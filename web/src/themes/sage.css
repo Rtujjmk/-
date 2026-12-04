@@ -1,0 +1,36 @@
+/*
+ * Blue: a calm, light palette with a soft blue canvas and dark blue ink.
+ * It defines every @usememos/ui theme token and is checked for accessible contrast.
+ */
+[data-theme="sage"] {
+  color-scheme: light;
+  --mu-canvas: #eaf4fb;
+  --mu-surface: #f8fbff;
+  --mu-well: #dceaf5;
+  --mu-hover: #e5f1f8;
+  --mu-selected: oklch(0.84 0.045 240);
+  --mu-key: #fbfdff;
+  --mu-key-hover: #eef6fc;
+  --mu-edge: #c4d4e0;
+  --mu-control-edge: oklch(0.55 0.025 240);
+  --mu-line: #d2e1ed;
+  --mu-overlay: rgba(18, 40, 60, 0.32);
+  --mu-text: #1b2c3a;
+  --mu-text-secondary: #3d5669;
+  --mu-text-disabled: var(--mu-text-secondary);
+  --mu-primary: #29465b;
+  --mu-primary-hover: #365a72;
+  --mu-on-primary: #f8fbfd;
+  --mu-accent: oklch(0.46 0.12 245);
+  --mu-selection: rgba(51, 125, 176, 0.2);
+  --mu-success: oklch(0.46 0.13 150);
+  --mu-success-soft: #e1eee3;
+  --mu-warning: oklch(0.48 0.11 70);
+  --mu-warning-soft: #f5e7cf;
+  --mu-danger: oklch(0.51 0.19 27);
+  --mu-danger-key: oklch(0.51 0.19 27);
+  --mu-danger-soft: #f6e1d9;
+  --mu-on-danger: #ffffff;
+  --mu-focus: var(--mu-primary);
+  --mu-focus-edge: var(--mu-text);
+}

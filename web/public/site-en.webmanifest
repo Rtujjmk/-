@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "lang": "en",
+  "name": "Заметки",
+  "short_name": "Заметки",
+  "description": "An open-source, self-hosted space for your notes, ideas, and everyday thoughts.",
+  "icons": [
+    { "src": "/android-chrome-192x192.png?v=ivory-plum", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/android-chrome-512x512.png?v=ivory-plum", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/maskable-icon-512x512.png?v=ivory-plum", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "categories": ["productivity"],
+  "display": "standalone",
+  "scope": "/",
+  "start_url": "/",
+  "theme_color": "#f5f0e9",
+  "background_color": "#f5f0e9"
+}

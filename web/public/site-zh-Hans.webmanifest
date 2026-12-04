@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "lang": "zh-Hans",
+  "name": "Заметки",
+  "short_name": "Заметки",
+  "description": "一个开源、自托管的空间，记录你的笔记、灵感和日常思绪。",
+  "icons": [
+    { "src": "/android-chrome-192x192.png?v=ivory-plum", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/android-chrome-512x512.png?v=ivory-plum", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/maskable-icon-512x512.png?v=ivory-plum", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "categories": ["productivity"],
+  "display": "standalone",
+  "scope": "/",
+  "start_url": "/",
+  "theme_color": "#f5f0e9",
+  "background_color": "#f5f0e9"
+}

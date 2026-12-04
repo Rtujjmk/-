@@ -1,0 +1,82 @@
+/*
+ * memos' theme entries on top of @usememos/ui (read web/node_modules/@usememos/ui/llms.txt).
+ * Colors and radius are the package's tokens, used through its `mu-` utilities
+ * (`bg-mu-surface`, `rounded-mu-md`) and `var(--mu-*)`. Light and Dark use Memos' soft-blue
+ * palette; custom themes live in their own files. App text uses the package's type classes
+ * (`mu-caption`, `mu-body`, `mu-label`, `mu-title`, `mu-heading`), not Tailwind text sizes.
+ * Memo text (the content view, the composer and its placeholder) stays 16px/24px at weight
+ * 400 with `text-base leading-6`: the scale has no regular 16px style, and `mu-title` is 500.
+ */
+@theme inline {
+  --font-sans: var(--mu-font-sans);
+  --font-mono: var(--mu-font-mono);
+  /* The wordmark face: Source Serif where installed, then serifs of a similar transitional cut. */
+  --font-serif:
+    "Source Serif 4", "Source Serif Pro", "Source Serif", Charter, "Iowan Old Style", Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --mu-canvas: #eef6fc;
+  --mu-surface: #f9fcff;
+  --mu-well: #dceaf5;
+  --mu-hover: #e5f1f8;
+  --mu-selected: #c9e0f0;
+  --mu-key: #ffffff;
+  --mu-key-hover: #eaf4fb;
+  --mu-edge: #b7cbd9;
+  --mu-control-edge: #71899b;
+  --mu-line: #d3e2ed;
+  --mu-overlay: rgba(18, 40, 60, 0.32);
+  --mu-text: #1b2c3a;
+  --mu-text-secondary: #3d5669;
+  --mu-text-disabled: #425a6c;
+  --mu-primary: #29465b;
+  --mu-primary-hover: #365a72;
+  --mu-on-primary: #f8fbfd;
+  --mu-accent: #1e5d86;
+  --mu-selection: rgba(51, 125, 176, 0.2);
+  --mu-success: oklch(0.46 0.13 150);
+  --mu-success-soft: #e1eee3;
+  --mu-warning: oklch(0.48 0.11 70);
+  --mu-warning-soft: #f5e7cf;
+  --mu-danger: oklch(0.51 0.19 27);
+  --mu-danger-key: oklch(0.51 0.19 27);
+  --mu-danger-soft: #f6e1d9;
+  --mu-on-danger: #ffffff;
+  --mu-focus: var(--mu-primary);
+  --mu-focus-edge: var(--mu-text);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --mu-canvas: #101d29;
+  --mu-surface: #172838;
+  --mu-well: #20364a;
+  --mu-hover: #243d52;
+  --mu-selected: #31536c;
+  --mu-key: #29465b;
+  --mu-key-hover: #365a72;
+  --mu-edge: #3a566b;
+  --mu-control-edge: #88a6bb;
+  --mu-line: #294154;
+  --mu-overlay: rgba(0, 0, 0, 0.62);
+  --mu-text: #e6f1f8;
+  --mu-text-secondary: #c0d3e1;
+  --mu-text-disabled: #b5c8d6;
+  --mu-primary: #d5eafa;
+  --mu-primary-hover: #e5f3fc;
+  --mu-on-primary: #172838;
+  --mu-accent: #91cef3;
+  --mu-selection: rgba(125, 192, 235, 0.28);
+  --mu-success: oklch(0.78 0.14 150);
+  --mu-success-soft: #193629;
+  --mu-warning: oklch(0.8 0.13 75);
+  --mu-warning-soft: #3a301e;
+  --mu-danger: #ff9d91;
+  --mu-danger-key: #a52e25;
+  --mu-danger-soft: #3d2426;
+  --mu-on-danger: #ffffff;
+  --mu-focus: var(--mu-primary);
+  --mu-focus-edge: var(--mu-edge);
+}

@@ -1,0 +1,50 @@
+import { BookOpenIcon, BracesIcon, ExternalLinkIcon, GitForkIcon, type TablerIcon } from "@/components/icons";
+import { useAppSidebar } from "@/contexts/AppSidebarContext";
+import { MEMOS_API_DOCUMENTATION_URL, MEMOS_DOCUMENTATION_URL, MEMOS_GITHUB_URL } from "@/lib/constants";
+import { cn } from "@/lib/utils";
+import { useTranslate } from "@/utils/i18n";
+import { SIDEBAR_ROW_CLASSES, SidebarRowIconSlot, sidebarRowStateClasses } from "./SidebarRow";
+import SidebarSection, { SIDEBAR_SECTION_STACK_CLASSES } from "./SidebarSection";
+
+interface ResourceLink {
+  labelKey: "about.documents" | "about.api-docs" | "about.github-repository";
+  href: string;
+  icon: TablerIcon;
+}
+
+const RESOURCE_LINKS: ResourceLink[] = [
+  { labelKey: "about.documents", href: MEMOS_DOCUMENTATION_URL, icon: BookOpenIcon },
+  { labelKey: "about.api-docs", href: MEMOS_API_DOCUMENTATION_URL, icon: BracesIcon },
+  { labelKey: "about.github-repository", href: MEMOS_GITHUB_URL, icon: GitForkIcon },
+];
+
+const CommonSidebarContent = () => {
+  const t = useTranslate();
+  const { setMobileOpen } = useAppSidebar();
+
+  return (
+    <div className={SIDEBAR_SECTION_STACK_CLASSES}>
+      <SidebarSection label={t("common.resources")}>
+        {RESOURCE_LINKS.map((resource) => (
+          <a
+            key={resource.href}
+            href={resource.href}
+            target="_blank"
+            rel="noreferrer"
+            onClick={() => setMobileOpen(false)}
+            className={cn(SIDEBAR_ROW_CLASSES, sidebarRowStateClasses())}
+          >
+            <SidebarRowIconSlot icon={resource.icon} />
+            <span className="min-w-0 flex-1 truncate">{t(resource.labelKey)}</span>
+            <ExternalLinkIcon
+              aria-hidden="true"
+              className="mu-icon-xs shrink-0 text-mu-text-secondary/50 transition-colors group-hover:text-mu-text/70"
+            />
+          </a>
+        ))}
+      </SidebarSection>
+    </div>
+  );
+};
+
+export default CommonSidebarContent;
