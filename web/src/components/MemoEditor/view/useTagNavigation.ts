@@ -1,6 +1,6 @@
 import { useLocation } from "react-router-dom";
 import { isMemoResourcePath, withMemoFilter } from "@/components/MemoView/navigation";
-import { type MemoFilter, stringifyFilters, useMemoFilterContext } from "@/contexts/MemoFilterContext";
+import { type MemoFilter, stringifyFilters, useMemoFilterContext } from "@/contexts/zamFilterContext";
 import useNavigateTo from "@/hooks/useNavigateTo";
 import { Routes } from "@/router";
 

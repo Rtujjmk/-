@@ -11,7 +11,7 @@ import { handleError } from "@/lib/error";
 import { showErrorToast, toast } from "@/lib/toast";
 import { ROUTES } from "@/router/routes";
 import { useTranslate } from "@/utils/i18n";
-import ChangeMemberPasswordDialog from "../ChangeMemberPasswordDialog";
+import ChangeMemberPasswordDialog from "../ChangeZamberPasswordDialog";
 import UpdateAccountDialog from "../UpdateAccountDialog";
 import UserAvatar from "../UserAvatar";
 import LinkedIdentitySection from "./LinkedIdentitySection";

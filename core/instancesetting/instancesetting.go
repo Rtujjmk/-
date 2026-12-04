@@ -12,9 +12,9 @@ import (
 	"github.com/pkg/errors"
 	"google.golang.org/protobuf/proto"
 
-	storepb "github.com/usememos/memos/proto/gen/store"
-	"github.com/usememos/memos/provider/ai"
-	"github.com/usememos/memos/store"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
+	"github.com/Rtujjmk/-/provider/ai"
+	"github.com/Rtujjmk/-/store"
 )
 
 // Validate reports the first rule the setting breaks, or nil.

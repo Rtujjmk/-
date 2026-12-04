@@ -6,9 +6,9 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/usememos/memos/internal/httphandler"
-	"github.com/usememos/memos/server/auth"
-	"github.com/usememos/memos/store"
+	"github.com/Rtujjmk/-/internal/httphandler"
+	"github.com/Rtujjmk/-/server/auth"
+	"github.com/Rtujjmk/-/store"
 )
 
 const (

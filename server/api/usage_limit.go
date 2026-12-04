@@ -6,8 +6,8 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	"github.com/usememos/memos/core/usagelimit"
-	"github.com/usememos/memos/store"
+	"github.com/Rtujjmk/-/core/usagelimit"
+	"github.com/Rtujjmk/-/store"
 )
 
 // checkMemoQuota refuses a new memo when the user has reached the memo limit.

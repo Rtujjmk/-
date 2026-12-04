@@ -7,7 +7,7 @@ import {
   MetadataRowIconSlot,
   MetadataRowRemoveControl,
 } from "@/components/MemoMetadata/MetadataSection";
-import type { Location } from "@/types/proto/api/memo_service_pb";
+import type { Location } from "@/types/proto/api/zam_service_pb";
 import { useTranslate } from "@/utils/i18n";
 import { getLocationCoordinatesText, getLocationDisplayText } from "./locationHelpers";
 

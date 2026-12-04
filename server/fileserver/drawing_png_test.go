@@ -11,13 +11,13 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/usememos/memos/internal/httphandler"
-	"github.com/usememos/memos/internal/testutil/fakes3"
-	apipb "github.com/usememos/memos/proto/gen/api"
-	storepb "github.com/usememos/memos/proto/gen/store"
-	"github.com/usememos/memos/server/api"
-	"github.com/usememos/memos/server/auth"
-	"github.com/usememos/memos/store"
+	"github.com/Rtujjmk/-/internal/httphandler"
+	"github.com/Rtujjmk/-/internal/testutil/fakes3"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
+	"github.com/Rtujjmk/-/server/api"
+	"github.com/Rtujjmk/-/server/auth"
+	"github.com/Rtujjmk/-/store"
 )
 
 // TestDrawingPNGRoundTripsUnchanged guards the drawing format of @usememos/canvas: a

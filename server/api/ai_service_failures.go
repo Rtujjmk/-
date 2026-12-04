@@ -10,7 +10,7 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	"github.com/usememos/memos/provider/ai"
+	"github.com/Rtujjmk/-/provider/ai"
 )
 
 // google.rpc.ErrorInfo reasons for a failed AI provider call, in errorInfoDomain.

@@ -13,8 +13,8 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	apipb "github.com/usememos/memos/proto/gen/api"
-	"github.com/usememos/memos/server/api"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	"github.com/Rtujjmk/-/server/api"
 )
 
 func TestSSOSignInRejectsRedirectURIOutsideInstanceCallback(t *testing.T) {

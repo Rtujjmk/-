@@ -15,12 +15,12 @@ import (
 	"google.golang.org/grpc/status"
 	"google.golang.org/protobuf/types/known/emptypb"
 
-	"github.com/usememos/memos/core/access"
-	"github.com/usememos/memos/internal/motionphoto"
-	"github.com/usememos/memos/internal/ratelimit"
-	apipb "github.com/usememos/memos/proto/gen/api"
-	storepb "github.com/usememos/memos/proto/gen/store"
-	"github.com/usememos/memos/store"
+	"github.com/Rtujjmk/-/core/access"
+	"github.com/Rtujjmk/-/internal/motionphoto"
+	"github.com/Rtujjmk/-/internal/ratelimit"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
+	"github.com/Rtujjmk/-/store"
 )
 
 const (

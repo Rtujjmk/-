@@ -1,9 +1,9 @@
 package api
 
 import (
-	"github.com/usememos/memos/core/instancesetting"
-	apipb "github.com/usememos/memos/proto/gen/api"
-	storepb "github.com/usememos/memos/proto/gen/store"
+	"github.com/Rtujjmk/-/core/instancesetting"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
 )
 
 // The conversion between API and store settings lives in core/instancesetting,

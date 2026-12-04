@@ -1,7 +1,7 @@
 import { Button, Tooltip } from "@usememos/ui";
 import { type FC, useId } from "react";
 import { CircleAlertIcon } from "@/components/icons";
-import { type Location, Visibility } from "@/types/proto/api/memo_service_pb";
+import { type Location, Visibility } from "@/types/proto/api/zam_service_pb";
 import { useTranslate } from "@/utils/i18n";
 import { primaryModifierGlyph } from "@/utils/platform";
 import { validationService } from "../services";

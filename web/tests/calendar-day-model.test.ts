@@ -3,7 +3,7 @@ import { timestampFromDate } from "@bufbuild/protobuf/wkt";
 import { describe, expect, it } from "vitest";
 import { buildCalendarMonthModel, getMemoThumbnail } from "@/components/CalendarView/dayModel";
 import { AttachmentSchema } from "@/types/proto/api/attachment_service_pb";
-import { type Memo, MemoSchema } from "@/types/proto/api/memo_service_pb";
+import { type Memo, MemoSchema } from "@/types/proto/api/zam_service_pb";
 
 const memoAt = (hour: number, overrides: MessageInitShape<typeof MemoSchema> = {}): Memo =>
   create(MemoSchema, {

@@ -32,7 +32,7 @@ describe("<LocalePicker>", () => {
     fireEvent.change(input, { target: { value: "klingon" } });
 
     const feedbackLink = await screen.findByRole("link", { name: "Language not found? Submit feedback" });
-    expect(feedbackLink).toHaveAttribute("href", expect.stringContaining("https://github.com/usememos/memos/issues/new"));
+    expect(feedbackLink).toHaveAttribute("href", expect.stringContaining("https://github.com/Rtujjmk/-/issues/new"));
   });
 
   it("finds a locale by name and picks it", async () => {

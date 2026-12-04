@@ -3,10 +3,10 @@ import { isEqual, uniqBy } from "lodash-es";
 import { type ReactNode, type RefObject, useEffect, useId, useState } from "react";
 import { ListTodoIcon, ZapIcon } from "@/components/icons";
 import { useOverflowTitle } from "@/hooks/useOverflowTitle";
-import { MAX_MEMO_SUGGESTIONS, type MemoSuggestion, type SuggestionItem } from "@/lib/memo-suggestions";
+import { MAX_MEMO_SUGGESTIONS, type MemoSuggestion, type SuggestionItem } from "@/lib/zam-suggestions";
 import { cn } from "@/lib/utils";
 import { useTranslate } from "@/utils/i18n";
-import { getAssignableVisibilityOptions, getVisibilityOption } from "@/utils/memo";
+import { getAssignableVisibilityOptions, getVisibilityOption } from "@/utils/zam";
 import { useEditorContext, useEditorSelector } from "../state";
 import type { EditorController } from "../types/editorController";
 

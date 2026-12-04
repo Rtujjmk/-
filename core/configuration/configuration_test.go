@@ -10,7 +10,7 @@ import (
 	"google.golang.org/protobuf/reflect/protodesc"
 	"google.golang.org/protobuf/types/descriptorpb"
 
-	apipb "github.com/usememos/memos/proto/gen/api"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
 )
 
 // placeholderResolver resolves every reference, so fixtures exercise the

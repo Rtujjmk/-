@@ -9,8 +9,8 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	apipb "github.com/usememos/memos/proto/gen/api"
-	"github.com/usememos/memos/store"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	"github.com/Rtujjmk/-/store"
 )
 
 func TestMemoReactionResourceNames(t *testing.T) {

@@ -2,11 +2,11 @@ import type { FC } from "react";
 import { useMemo } from "react";
 import { LinkIcon, MilestoneIcon } from "@/components/icons";
 import { METADATA_ROW_BOX_CLASSES, MetadataRowDetail, MetadataRowRemoveControl } from "@/components/MemoMetadata/MetadataSection";
-import type { MemoRelation } from "@/types/proto/api/memo_service_pb";
+import type { MemoRelation } from "@/types/proto/api/zam_service_pb";
 import { useTranslate } from "@/utils/i18n";
 import RelationRow from "./RelationRow";
 import { getEditorBacklinkRelations, getEditorReferenceRelations } from "./relationHelpers";
-import { useRelationMemoDates, useResolvedRelationMemos } from "./useResolvedRelationMemos";
+import { useRelationMemoDates, useResolvedRelationMemos } from "./useResolvedRelationzametki";
 
 interface RelationListEditorProps {
   relations: MemoRelation[];

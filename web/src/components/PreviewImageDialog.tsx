@@ -7,7 +7,7 @@ import MotionPhotoPreview from "@/components/MotionPhotoPreview";
 import useMediaQuery from "@/hooks/useMediaQuery";
 import { cn } from "@/lib/utils";
 import type { Attachment } from "@/types/proto/api/attachment_service_pb";
-import type { Memo } from "@/types/proto/api/memo_service_pb";
+import type { Memo } from "@/types/proto/api/zam_service_pb";
 import { getAttachmentUrl } from "@/utils/attachment";
 import { useTranslate } from "@/utils/i18n";
 import type { PreviewMediaItem } from "@/utils/media-item";

@@ -1,9 +1,9 @@
 package api
 
 import (
-	apipb "github.com/usememos/memos/proto/gen/api"
-	storepb "github.com/usememos/memos/proto/gen/store"
-	"github.com/usememos/memos/store"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
+	"github.com/Rtujjmk/-/store"
 )
 
 func convertMotionMediaFromStore(motion *storepb.MotionMedia) *apipb.MotionMedia {

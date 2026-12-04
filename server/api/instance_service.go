@@ -11,12 +11,12 @@ import (
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/emptypb"
 
-	"github.com/usememos/memos/core/configuration"
-	"github.com/usememos/memos/core/instancesetting"
-	"github.com/usememos/memos/core/notification"
-	apipb "github.com/usememos/memos/proto/gen/api"
-	storepb "github.com/usememos/memos/proto/gen/store"
-	"github.com/usememos/memos/store"
+	"github.com/Rtujjmk/-/core/configuration"
+	"github.com/Rtujjmk/-/core/instancesetting"
+	"github.com/Rtujjmk/-/core/notification"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
+	"github.com/Rtujjmk/-/store"
 )
 
 const maxBatchGetInstanceSettings = 100

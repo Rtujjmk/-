@@ -8,8 +8,8 @@ import (
 	"google.golang.org/grpc/status"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	"github.com/usememos/memos/core/memoembedding"
-	apipb "github.com/usememos/memos/proto/gen/api"
+	"github.com/Rtujjmk/-/core/memoembedding"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
 )
 
 // GetEmbeddingIndexStatus reports how far the instance has indexed its memos for semantic search.

@@ -10,9 +10,9 @@ import AppSidebar, {
   useSidebarWidth,
 } from "@/components/AppSidebar";
 import { AppSidebarProvider } from "@/contexts/AppSidebarContext";
-import { GlobalMemoEditorProvider } from "@/contexts/GlobalMemoEditorContext";
+import { GlobalMemoEditorProvider } from "@/contexts/GlobalzamEditorContext";
 import { useInstance } from "@/contexts/InstanceContext";
-import { MemoFilterProvider, useMemoFilterContext } from "@/contexts/MemoFilterContext";
+import { MemoFilterProvider, useMemoFilterContext } from "@/contexts/zamFilterContext";
 import { SpaceProvider } from "@/contexts/SpaceContext";
 import useCurrentUser from "@/hooks/useCurrentUser";
 import useMediaQuery from "@/hooks/useMediaQuery";

@@ -18,21 +18,21 @@ import {
   type TablerIcon,
   Trash2Icon,
 } from "@/components/icons";
-import { MAP_MEMO_FILTER } from "@/components/MapView/useMapMemos";
+import { MAP_MEMO_FILTER } from "@/components/MapView/useMapzametki";
 import { MemoDetailSidebar } from "@/components/MemoDetailSidebar";
-import MemoDisplaySettingMenu from "@/components/MemoDisplaySettingMenu";
+import MemoDisplaySettingMenu from "@/components/zamDisplaySettingMenu";
 import { DEFAULT_SETTING_SECTION, SETTINGS_SECTIONS } from "@/components/Settings/settingSections";
 import StatisticsView from "@/components/StatisticsView";
 import { type AttachmentSection, type InboxFilter, useAppSidebar } from "@/contexts/AppSidebarContext";
 import { useAuth } from "@/contexts/AuthContext";
-import { useGlobalMemoEditor } from "@/contexts/GlobalMemoEditorContext";
+import { useGlobalMemoEditor } from "@/contexts/GlobalzamEditorContext";
 import { useInstance } from "@/contexts/InstanceContext";
 import { useSpaceContext } from "@/contexts/SpaceContext";
 import { useAttachmentLibraryStats } from "@/hooks/useAttachmentLibrary";
 import useCurrentUser from "@/hooks/useCurrentUser";
-import { useFilteredMemoStats } from "@/hooks/useFilteredMemoStats";
+import { useFilteredMemoStats } from "@/hooks/useFilteredzametkitats";
 import useMediaQuery from "@/hooks/useMediaQuery";
-import { useCommentScopeFilter } from "@/hooks/useMemoFilters";
+import { useCommentScopeFilter } from "@/hooks/usezamFilters";
 import { useNotifications } from "@/hooks/useUserQueries";
 import { combineCELFilters } from "@/lib/cel-filter";
 import { cn } from "@/lib/utils";

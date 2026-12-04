@@ -2,7 +2,7 @@
 // Uses the editor's syntax tree for accurate task detection that properly handles code blocks
 
 import { visit } from "@usememos/editor";
-import { parseMemoAst } from "@/lib/memo-ast";
+import { parseMemoAst } from "@/lib/zam-ast";
 
 interface TaskInfo {
   lineNumber: number;

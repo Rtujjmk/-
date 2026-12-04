@@ -13,8 +13,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	apipb "github.com/usememos/memos/proto/gen/api"
-	"github.com/usememos/memos/proto/gen/api/apiconnect"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	"github.com/Rtujjmk/-/proto/gen/api/apiconnect"
 )
 
 func TestSuggestTags(t *testing.T) {

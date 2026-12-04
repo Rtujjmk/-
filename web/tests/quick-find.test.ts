@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { buildQuickFindFilters, readQuickFindQuery, resolveQuickFindSubmission } from "@/components/AppSidebar/QuickFindDialog";
-import { getAboutSearchQuery, type MemoFilter, parseFilterQuery, replaceFiltersByFactor } from "@/contexts/MemoFilterContext";
+import { getAboutSearchQuery, type MemoFilter, parseFilterQuery, replaceFiltersByFactor } from "@/contexts/zamFilterContext";
 
 describe("Quick Find", () => {
   const scopedFilters: MemoFilter[] = [

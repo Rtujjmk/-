@@ -1,5 +1,5 @@
 import { matchPath } from "react-router-dom";
-import { isCalendarRoute, isMemoScopeRoute, type MemoScope, resolveMemoScope } from "@/lib/memo-views";
+import { isCalendarRoute, isMemoScopeRoute, type MemoScope, resolveMemoScope } from "@/lib/zam-views";
 import { getCollectionHomePath, ROUTES, resolveCollectionRoute } from "@/router/routes";
 
 export type SidebarRouteKind = MemoScope | "views" | "calendar" | "map" | "attachments" | "inbox" | "settings" | "memo" | "common";

@@ -11,14 +11,14 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	"github.com/usememos/memos/internal/ratelimit"
-	apipb "github.com/usememos/memos/proto/gen/api"
-	storepb "github.com/usememos/memos/proto/gen/store"
-	"github.com/usememos/memos/provider/ai"
-	"github.com/usememos/memos/provider/ai/audiollm"
-	audiollmgemini "github.com/usememos/memos/provider/ai/audiollm/gemini"
-	"github.com/usememos/memos/provider/ai/stt"
-	sttopenai "github.com/usememos/memos/provider/ai/stt/openai"
+	"github.com/Rtujjmk/-/internal/ratelimit"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
+	"github.com/Rtujjmk/-/provider/ai"
+	"github.com/Rtujjmk/-/provider/ai/audiollm"
+	audiollmgemini "github.com/Rtujjmk/-/provider/ai/audiollm/gemini"
+	"github.com/Rtujjmk/-/provider/ai/stt"
+	sttopenai "github.com/Rtujjmk/-/provider/ai/stt/openai"
 )
 
 const (

@@ -2,7 +2,7 @@ import { Toggle, Tooltip } from "@usememos/ui";
 import { useEffect, useId, useRef, useState } from "react";
 import { emojiName } from "@/lib/emoji";
 import { cn } from "@/lib/utils";
-import type { Memo } from "@/types/proto/api/memo_service_pb";
+import type { Memo } from "@/types/proto/api/zam_service_pb";
 import { useReactionActions } from "./hooks";
 
 interface Props {

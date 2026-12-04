@@ -15,16 +15,16 @@ import (
 	"github.com/pkg/errors"
 	"golang.org/x/sync/semaphore"
 
-	"github.com/usememos/memos/core/memoembedding"
-	"github.com/usememos/memos/core/notification"
-	"github.com/usememos/memos/internal/httphandler"
-	"github.com/usememos/memos/internal/linkmeta"
-	"github.com/usememos/memos/internal/profile"
-	"github.com/usememos/memos/internal/ratelimit"
-	"github.com/usememos/memos/markdown"
-	apipb "github.com/usememos/memos/proto/gen/api"
-	"github.com/usememos/memos/server/auth"
-	"github.com/usememos/memos/store"
+	"github.com/Rtujjmk/-/core/memoembedding"
+	"github.com/Rtujjmk/-/core/notification"
+	"github.com/Rtujjmk/-/internal/httphandler"
+	"github.com/Rtujjmk/-/internal/linkmeta"
+	"github.com/Rtujjmk/-/internal/profile"
+	"github.com/Rtujjmk/-/internal/ratelimit"
+	"github.com/Rtujjmk/-/markdown"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	"github.com/Rtujjmk/-/server/auth"
+	"github.com/Rtujjmk/-/store"
 )
 
 // MaxAPIRequestBytes caps the size of a request body accepted by the API. The
@@ -268,7 +268,7 @@ func (s *APIService) NewHandler(ctx context.Context) (http.Handler, error) {
 
 // removedAPIMessage tells clients of the removed v1 API where it went.
 const removedAPIMessage = "API v1 has been removed. Use /api/... for REST and /memos.api.<Service>/<Method> for Connect. " +
-	"See https://github.com/usememos/memos/blob/main/proto/api/CHANGELOG.md"
+	"See https://github.com/Rtujjmk/-/blob/main/proto/api/CHANGELOG.md"
 
 // removedAPIVersionHandler answers requests to the removed /api/v1 and
 // memos.api.v1 routes with 410 Gone, in the error body shape each transport's

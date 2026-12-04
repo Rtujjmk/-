@@ -15,11 +15,11 @@ import (
 	"google.golang.org/protobuf/types/known/fieldmaskpb"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	apipb "github.com/usememos/memos/proto/gen/api"
-	storepb "github.com/usememos/memos/proto/gen/store"
-	"github.com/usememos/memos/server/api"
-	"github.com/usememos/memos/server/auth"
-	"github.com/usememos/memos/store"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
+	"github.com/Rtujjmk/-/server/api"
+	"github.com/Rtujjmk/-/server/auth"
+	"github.com/Rtujjmk/-/store"
 )
 
 func addSession(ctx context.Context, t *testing.T, ts *TestService, userID int32, tokenID string) {

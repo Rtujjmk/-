@@ -3,8 +3,8 @@ package api
 import (
 	"github.com/pkg/errors"
 
-	coreuser "github.com/usememos/memos/core/user"
-	"github.com/usememos/memos/internal/random"
+	coreuser "github.com/Rtujjmk/-/core/user"
+	"github.com/Rtujjmk/-/internal/random"
 )
 
 const ssoUsernameFallbackAttempts = 5

@@ -4,7 +4,7 @@ import { Code, type ConnectError } from "@connectrpc/connect";
 import { type QueryClient, type QueryKey, useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { spaceServiceClient } from "@/connect";
 import { attachmentKeys } from "@/hooks/useAttachmentQueries";
-import { memoKeys } from "@/hooks/useMemoQueries";
+import { memoKeys } from "@/hooks/usezamQueries";
 import { userKeys } from "@/hooks/useUserQueries";
 import { hasConnectCode } from "@/lib/error";
 import {

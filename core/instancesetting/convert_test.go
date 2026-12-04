@@ -7,7 +7,7 @@ import (
 	colorpb "google.golang.org/genproto/googleapis/type/color"
 	"google.golang.org/protobuf/proto"
 
-	storepb "github.com/usememos/memos/proto/gen/store"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
 )
 
 // TestConversionRoundTrips converts fully populated stored settings to the API

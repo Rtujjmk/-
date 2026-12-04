@@ -10,10 +10,10 @@ import (
 	"golang.org/x/crypto/bcrypt"
 	"google.golang.org/protobuf/proto"
 
-	"github.com/usememos/memos/internal/profile"
-	"github.com/usememos/memos/markdown"
-	"github.com/usememos/memos/store"
-	"github.com/usememos/memos/store/db/sqlite"
+	"github.com/Rtujjmk/-/internal/profile"
+	"github.com/Rtujjmk/-/markdown"
+	"github.com/Rtujjmk/-/store"
+	"github.com/Rtujjmk/-/store/db/sqlite"
 )
 
 func newDemoStore(t *testing.T) *store.Store {

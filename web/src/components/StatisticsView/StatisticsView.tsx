@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { MonthCalendar } from "@/components/ActivityCalendar";
-import { useMemoFilterContext } from "@/contexts/MemoFilterContext";
+import { useMemoFilterContext } from "@/contexts/zamFilterContext";
 import { useDateFilterNavigation } from "@/hooks";
 import { getCurrentMonth } from "@/lib/calendar-utils";
 import type { StatisticsData } from "@/types/statistics";

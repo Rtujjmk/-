@@ -7,9 +7,9 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	storepb "github.com/usememos/memos/proto/gen/store"
-	"github.com/usememos/memos/store"
-	storedb "github.com/usememos/memos/store/db"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
+	"github.com/Rtujjmk/-/store"
+	storedb "github.com/Rtujjmk/-/store/db"
 )
 
 type delayedInstanceSettingCreateDriver struct {

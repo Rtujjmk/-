@@ -7,12 +7,12 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/usememos/memos/internal/testutil/fakes3"
-	apipb "github.com/usememos/memos/proto/gen/api"
-	storepb "github.com/usememos/memos/proto/gen/store"
-	"github.com/usememos/memos/provider/storage/s3"
-	"github.com/usememos/memos/server/api"
-	"github.com/usememos/memos/store"
+	"github.com/Rtujjmk/-/internal/testutil/fakes3"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
+	"github.com/Rtujjmk/-/provider/storage/s3"
+	"github.com/Rtujjmk/-/server/api"
+	"github.com/Rtujjmk/-/store"
 )
 
 func TestS3AttachmentLifecycleAcrossStorageChange(t *testing.T) {

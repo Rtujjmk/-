@@ -9,7 +9,7 @@ import {
   type UploadAttachmentSpec,
   UploadAttachmentSpecSchema,
 } from "@/types/proto/api/attachment_service_pb";
-import { type CreateMemoRequest, CreateMemoRequestSchema, LocationSchema, type Memo, MemoSchema } from "@/types/proto/api/memo_service_pb";
+import { type CreateMemoRequest, CreateMemoRequestSchema, LocationSchema, type Memo, MemoSchema } from "@/types/proto/api/zam_service_pb";
 import {
   attachmentNameOf,
   beginOutboxCreate,

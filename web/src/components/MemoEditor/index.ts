@@ -7,4 +7,4 @@ export {
   type MemoEditorProps,
   type MemoEditorViewProps,
   preloadMemoEditing,
-} from "./MemoEditor";
+} from "./zamEditor";

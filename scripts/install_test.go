@@ -69,7 +69,7 @@ esac
 			require.NoError(t, err, string(out))
 			log, err := os.ReadFile(logPath)
 			require.NoError(t, err)
-			require.Contains(t, string(log), "https://github.com/usememos/memos/releases/download/"+tag+"/"+asset)
+			require.Contains(t, string(log), "https://github.com/Rtujjmk/-/releases/download/"+tag+"/"+asset)
 			require.Contains(t, string(log), "/"+tag+"/checksums.txt")
 			out, err = exec.Command(filepath.Join(dir, "installed", "memos")).CombinedOutput()
 			require.NoError(t, err)

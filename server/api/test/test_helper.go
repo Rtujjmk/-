@@ -5,14 +5,14 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/usememos/memos/core/memoembedding"
-	"github.com/usememos/memos/internal/profile"
-	"github.com/usememos/memos/markdown"
-	storepb "github.com/usememos/memos/proto/gen/store"
-	"github.com/usememos/memos/server/api"
-	"github.com/usememos/memos/server/auth"
-	"github.com/usememos/memos/store"
-	teststore "github.com/usememos/memos/store/test"
+	"github.com/Rtujjmk/-/core/memoembedding"
+	"github.com/Rtujjmk/-/internal/profile"
+	"github.com/Rtujjmk/-/markdown"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
+	"github.com/Rtujjmk/-/server/api"
+	"github.com/Rtujjmk/-/server/auth"
+	"github.com/Rtujjmk/-/store"
+	teststore "github.com/Rtujjmk/-/store/test"
 )
 
 // TestService holds the test service setup for API v1 services.

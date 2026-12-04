@@ -23,7 +23,7 @@ import {
   trimViews,
 } from "@/lib/offline/reading-copy";
 import { AttachmentSchema } from "@/types/proto/api/attachment_service_pb";
-import { CreateMemoRequestSchema, ListMemosResponseSchema, MemoSchema } from "@/types/proto/api/memo_service_pb";
+import { CreateMemoRequestSchema, ListMemosResponseSchema, MemoSchema } from "@/types/proto/api/zam_service_pb";
 
 const ALICE = "users/alice";
 const LIST_KEY = ["memos", "list", { filter: 'creator == "users/alice"', pageSize: 16 }];

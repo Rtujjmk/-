@@ -5,7 +5,7 @@ import {
   restampDefaultCreateTime,
   withTimeOfDay,
 } from "@/components/MemoEditor/edit/utils/deriveDefaultCreateTime";
-import type { MemoFilter } from "@/contexts/MemoFilterContext";
+import type { MemoFilter } from "@/contexts/zamFilterContext";
 
 describe("deriveDefaultCreateTimeFromFilters", () => {
   const now = new Date(2026, 4, 2, 14, 32, 10); // 2026-05-02 14:32:10 local

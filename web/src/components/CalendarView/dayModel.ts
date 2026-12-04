@@ -10,11 +10,11 @@ import {
 } from "@usememos/editor";
 import dayjs from "dayjs";
 import type { MemoTimeBasis } from "@/contexts/ViewContext";
-import { getMemoSortTime } from "@/hooks/useMemoSorting";
+import { getMemoSortTime } from "@/hooks/usezametkiorting";
 import { ISO_DATE_FORMAT } from "@/lib/calendar-utils";
 import { allowedAttributeValue } from "@/lib/html-sanitize-schema";
-import { parseMemoAst } from "@/lib/memo-ast";
-import type { Memo } from "@/types/proto/api/memo_service_pb";
+import { parseMemoAst } from "@/lib/zam-ast";
+import type { Memo } from "@/types/proto/api/zam_service_pb";
 import { getAttachmentThumbnailUrl, getAttachmentUrl, isImage } from "@/utils/attachment";
 import { classifyManagedAttachmentImageURL, extractAttachmentUIDFromName } from "@/utils/managed-attachment";
 

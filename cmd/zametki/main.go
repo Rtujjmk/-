@@ -15,15 +15,15 @@ import (
 	"github.com/spf13/cobra"
 	"github.com/spf13/viper"
 
-	"github.com/usememos/memos/core/configuration"
-	"github.com/usememos/memos/internal/profile"
-	"github.com/usememos/memos/internal/version"
-	"github.com/usememos/memos/internal/webhook"
-	apipb "github.com/usememos/memos/proto/gen/api"
-	storepb "github.com/usememos/memos/proto/gen/store"
-	"github.com/usememos/memos/server"
-	"github.com/usememos/memos/store"
-	"github.com/usememos/memos/store/db"
+	"github.com/Rtujjmk/-/core/configuration"
+	"github.com/Rtujjmk/-/internal/profile"
+	"github.com/Rtujjmk/-/internal/version"
+	"github.com/Rtujjmk/-/internal/webhook"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
+	"github.com/Rtujjmk/-/server"
+	"github.com/Rtujjmk/-/store"
+	"github.com/Rtujjmk/-/store/db"
 )
 
 func initSlogDefault() {

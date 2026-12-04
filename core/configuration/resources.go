@@ -5,11 +5,11 @@ import (
 
 	"github.com/pkg/errors"
 
-	"github.com/usememos/memos/core/identityprovider"
-	"github.com/usememos/memos/core/instancesetting"
-	apipb "github.com/usememos/memos/proto/gen/api"
-	storepb "github.com/usememos/memos/proto/gen/store"
-	"github.com/usememos/memos/store"
+	"github.com/Rtujjmk/-/core/identityprovider"
+	"github.com/Rtujjmk/-/core/instancesetting"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
+	"github.com/Rtujjmk/-/store"
 )
 
 // checkResources runs the rules each resource must meet before it is stored,

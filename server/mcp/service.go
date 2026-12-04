@@ -10,10 +10,10 @@ import (
 	"github.com/pkg/errors"
 	"gopkg.in/yaml.v3"
 
-	"github.com/usememos/memos/internal/httphandler"
-	"github.com/usememos/memos/internal/profile"
-	memosproto "github.com/usememos/memos/proto"
-	"github.com/usememos/memos/server/api"
+	"github.com/Rtujjmk/-/internal/httphandler"
+	"github.com/Rtujjmk/-/internal/profile"
+	memosproto "github.com/Rtujjmk/-/proto"
+	"github.com/Rtujjmk/-/server/api"
 )
 
 // maxMCPRequestBytes caps the /mcp request body. It tracks the API limit because

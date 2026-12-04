@@ -51,7 +51,7 @@ import {
 import { getPendingFileUrl } from "@/lib/offline/pending-files";
 import { reportReachable, reportUnreachable, TransportError } from "@/lib/offline/reachability";
 import { AttachmentSchema, UploadAttachmentSpecSchema } from "@/types/proto/api/attachment_service_pb";
-import { type CreateMemoRequest, CreateMemoRequestSchema, type Memo, MemoSchema, Visibility } from "@/types/proto/api/memo_service_pb";
+import { type CreateMemoRequest, CreateMemoRequestSchema, type Memo, MemoSchema, Visibility } from "@/types/proto/api/zam_service_pb";
 
 const ALICE = "users/alice";
 

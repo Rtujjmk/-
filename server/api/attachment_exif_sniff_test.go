@@ -11,8 +11,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	apipb "github.com/usememos/memos/proto/gen/api"
-	"github.com/usememos/memos/store"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	"github.com/Rtujjmk/-/store"
 )
 
 const exifTestMarker = "MEMOS-GPS-MARKER-0123456789"

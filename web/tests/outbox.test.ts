@@ -28,7 +28,7 @@ import {
   updateQueuedMemo,
 } from "@/lib/offline/outbox";
 import { AttachmentSchema, UploadAttachmentSpecSchema } from "@/types/proto/api/attachment_service_pb";
-import { CreateMemoRequestSchema, MemoSchema, Visibility } from "@/types/proto/api/memo_service_pb";
+import { CreateMemoRequestSchema, MemoSchema, Visibility } from "@/types/proto/api/zam_service_pb";
 
 const requestFor = (content: string) =>
   create(CreateMemoRequestSchema, { memo: create(MemoSchema, { content, visibility: Visibility.PRIVATE }) });

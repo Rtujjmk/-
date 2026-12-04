@@ -11,8 +11,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/usememos/memos/internal/testutil/fakes3"
-	storepb "github.com/usememos/memos/proto/gen/store"
+	"github.com/Rtujjmk/-/internal/testutil/fakes3"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
 )
 
 // assertObjectLifecycle exercises the full driver contract — upload, download,

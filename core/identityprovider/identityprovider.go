@@ -9,8 +9,8 @@ import (
 
 	"github.com/pkg/errors"
 
-	"github.com/usememos/memos/internal/identifier"
-	storepb "github.com/usememos/memos/proto/gen/store"
+	"github.com/Rtujjmk/-/internal/identifier"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
 )
 
 // Validate reports the first rule the provider breaks, or nil. It checks the

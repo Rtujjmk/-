@@ -2,7 +2,7 @@ import { render } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { UserLockIcon } from "@/components/icons";
 import VisibilityIcon from "@/components/VisibilityIcon";
-import { Visibility } from "@/types/proto/api/memo_service_pb";
+import { Visibility } from "@/types/proto/api/zam_service_pb";
 import {
   convertVisibilityFromString,
   convertVisibilityToString,
@@ -10,7 +10,7 @@ import {
   getAssignableVisibilityOptions,
   getVisibilityOption,
   VISIBILITY_OPTIONS,
-} from "@/utils/memo";
+} from "@/utils/zam";
 
 const values = (options: readonly { value: Visibility }[]) => options.map((option) => option.value);
 

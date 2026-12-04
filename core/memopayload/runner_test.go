@@ -8,12 +8,12 @@ import (
 	"github.com/stretchr/testify/require"
 	"google.golang.org/protobuf/proto"
 
-	"github.com/usememos/memos/core/memopayload"
-	"github.com/usememos/memos/internal/profile"
-	"github.com/usememos/memos/markdown"
-	storepb "github.com/usememos/memos/proto/gen/store"
-	"github.com/usememos/memos/store"
-	teststore "github.com/usememos/memos/store/test"
+	"github.com/Rtujjmk/-/core/memopayload"
+	"github.com/Rtujjmk/-/internal/profile"
+	"github.com/Rtujjmk/-/markdown"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
+	"github.com/Rtujjmk/-/store"
+	teststore "github.com/Rtujjmk/-/store/test"
 )
 
 func TestBackfillRebuildsOncePerVersion(t *testing.T) {

@@ -4,9 +4,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/usememos/memos/internal/profile"
-	"github.com/usememos/memos/provider/storage"
-	"github.com/usememos/memos/store/cache"
+	"github.com/Rtujjmk/-/internal/profile"
+	"github.com/Rtujjmk/-/provider/storage"
+	"github.com/Rtujjmk/-/store/cache"
 )
 
 // Store provides database access to all raw objects.

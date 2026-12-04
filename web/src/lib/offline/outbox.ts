@@ -3,7 +3,7 @@ import { timestampFromDate } from "@bufbuild/protobuf/wkt";
 import { memoNamePrefix } from "@/lib/resource-names";
 import { type UploadAttachmentSpec, UploadAttachmentSpecSchema } from "@/types/proto/api/attachment_service_pb";
 import { State } from "@/types/proto/api/common_pb";
-import { type CreateMemoRequest, CreateMemoRequestSchema, type Memo, MemoSchema } from "@/types/proto/api/memo_service_pb";
+import { type CreateMemoRequest, CreateMemoRequestSchema, type Memo, MemoSchema } from "@/types/proto/api/zam_service_pb";
 import { OUTBOX_FILES_STORE, OUTBOX_STORE, patchInStore, withStore, withTransaction } from "./db";
 import { newResourceId } from "./ids";
 import { releaseAllPendingFiles, releasePendingFile, setPendingFile } from "./pending-files";

@@ -8,7 +8,7 @@ import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vite
 import DrawingViewer from "@/components/DrawingSheet/DrawingViewer";
 import { AttachmentGallery } from "@/components/MemoMetadata/Attachment/AttachmentListView";
 import { AttachmentSchema } from "@/types/proto/api/attachment_service_pb";
-import { MemoSchema } from "@/types/proto/api/memo_service_pb";
+import { MemoSchema } from "@/types/proto/api/zam_service_pb";
 import { User_Role, UserSchema } from "@/types/proto/api/user_service_pb";
 
 const mocks = vi.hoisted(() => ({

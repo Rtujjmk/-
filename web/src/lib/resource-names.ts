@@ -1,5 +1,5 @@
 import { InstanceSetting_Key } from "@/types/proto/api/instance_service_pb";
-import { Visibility } from "@/types/proto/api/memo_service_pb";
+import { Visibility } from "@/types/proto/api/zam_service_pb";
 import { UserSetting_Key } from "@/types/proto/api/user_service_pb";
 
 export const instanceSettingNamePrefix = "instance/settings/";

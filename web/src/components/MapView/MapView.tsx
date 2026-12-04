@@ -7,17 +7,17 @@ import { CrosshairIcon, MinusIcon, PlusIcon } from "@/components/icons";
 import { getLocationCoordinatesText } from "@/components/MemoMetadata/Location/locationHelpers";
 import { MEMO_PANEL_INSET, MEMO_PANEL_WIDTH_CSS, MemoPanel, MemoPanelList, type MemoPanelSize } from "@/components/MemoPanel";
 import { createMemoNavigationState } from "@/components/MemoView/navigation";
-import { useMemoFilterContext } from "@/contexts/MemoFilterContext";
+import { useMemoFilterContext } from "@/contexts/zamFilterContext";
 import { useSpaceContext } from "@/contexts/SpaceContext";
 import useCurrentUser from "@/hooks/useCurrentUser";
 import useMediaQuery from "@/hooks/useMediaQuery";
 import { toast } from "@/lib/toast";
 import { cn } from "@/lib/utils";
-import { LocationSchema } from "@/types/proto/api/memo_service_pb";
+import { LocationSchema } from "@/types/proto/api/zam_service_pb";
 import { useTranslate } from "@/utils/i18n";
 import { fitMemos, MapCanvas } from "./MapCanvas";
 import { locationKey, type MapViewport, pointLabel, readViewport, splitLabel } from "./model";
-import { useMapMemos } from "./useMapMemos";
+import { useMapMemos } from "./useMapzametki";
 import { useMapPins } from "./useMapPins";
 
 /** Enough map beside the card to keep a selection visible. */

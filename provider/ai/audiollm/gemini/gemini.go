@@ -12,9 +12,9 @@ import (
 	"github.com/pkg/errors"
 	"google.golang.org/genai"
 
-	"github.com/usememos/memos/provider/ai"
-	"github.com/usememos/memos/provider/ai/audio"
-	"github.com/usememos/memos/provider/ai/audiollm"
+	"github.com/Rtujjmk/-/provider/ai"
+	"github.com/Rtujjmk/-/provider/ai/audio"
+	"github.com/Rtujjmk/-/provider/ai/audiollm"
 )
 
 const maxInlineSize = 14 * 1024 * 1024

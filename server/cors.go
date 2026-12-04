@@ -5,8 +5,8 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/usememos/memos/internal/httphandler"
-	"github.com/usememos/memos/internal/profile"
+	"github.com/Rtujjmk/-/internal/httphandler"
+	"github.com/Rtujjmk/-/internal/profile"
 )
 
 func newCORSMiddleware(profile *profile.Profile, mux *http.ServeMux) func(http.Handler) http.Handler {

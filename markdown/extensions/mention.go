@@ -7,9 +7,9 @@ import (
 	"github.com/yuin/goldmark/text"
 	"github.com/yuin/goldmark/util"
 
-	"github.com/usememos/memos/internal/identifier"
-	mast "github.com/usememos/memos/markdown/ast"
-	mparser "github.com/usememos/memos/markdown/parser"
+	"github.com/Rtujjmk/-/internal/identifier"
+	mast "github.com/Rtujjmk/-/markdown/ast"
+	mparser "github.com/Rtujjmk/-/markdown/parser"
 )
 
 type mentionExtension struct{}

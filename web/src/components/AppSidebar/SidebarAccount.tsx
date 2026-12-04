@@ -6,7 +6,7 @@ import UserAvatar from "@/components/UserAvatar";
 import UserMenu from "@/components/UserMenu";
 import { useAppSidebar } from "@/contexts/AppSidebarContext";
 import useCurrentUser from "@/hooks/useCurrentUser";
-import { useSSEConnectionStatus } from "@/hooks/useLiveMemoRefresh";
+import { useSSEConnectionStatus } from "@/hooks/useLiveZamRefresh";
 import { useReachability } from "@/hooks/useReachability";
 import { useUnreadInbox } from "@/hooks/useUnreadInbox";
 import { cn } from "@/lib/utils";

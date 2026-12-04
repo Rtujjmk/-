@@ -1,6 +1,6 @@
 import type { Query, QueryClient, QueryKey } from "@tanstack/react-query";
 import { getDevicePreferences } from "@/lib/device-preferences";
-import { withoutMemo } from "@/lib/memo-collection";
+import { withoutMemo } from "@/lib/zam-collection";
 import { memoNamePrefix } from "@/lib/resource-names";
 import { SNAPSHOT_STORE, VIEWS_STORE, withStore, withTransaction } from "./db";
 import { getPendingMemo } from "./outbox";

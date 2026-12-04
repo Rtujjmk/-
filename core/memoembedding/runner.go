@@ -9,8 +9,8 @@ import (
 
 	"github.com/pkg/errors"
 
-	"github.com/usememos/memos/provider/ai"
-	"github.com/usememos/memos/store"
+	"github.com/Rtujjmk/-/provider/ai"
+	"github.com/Rtujjmk/-/store"
 )
 
 const (

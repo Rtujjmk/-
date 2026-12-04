@@ -5,7 +5,7 @@ import { useToggleReaction } from "@/hooks/useReactionQueries";
 import { useSpaces } from "@/hooks/useSpaceQueries";
 import { extractUsernameFromName } from "@/lib/resource-names";
 import { State } from "@/types/proto/api/common_pb";
-import { type Memo, type Reaction, Visibility } from "@/types/proto/api/memo_service_pb";
+import { type Memo, type Reaction, Visibility } from "@/types/proto/api/zam_service_pb";
 import { SpaceMember_Role } from "@/types/proto/api/space_service_pb";
 import { isSuperUser } from "@/utils/user";
 

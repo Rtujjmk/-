@@ -5,5 +5,5 @@ export {
   MemoPanel,
   type MemoPanelProps,
   type MemoPanelSize,
-} from "./MemoPanel";
-export { type MemoPanelCompose, MemoPanelList, type MemoPanelListProps } from "./MemoPanelList";
+} from "./zamPanel";
+export { type MemoPanelCompose, MemoPanelList, type MemoPanelListProps } from "./zamPanelList";

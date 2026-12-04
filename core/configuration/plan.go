@@ -10,12 +10,12 @@ import (
 	"github.com/pkg/errors"
 	"google.golang.org/protobuf/proto"
 
-	"github.com/usememos/memos/core/identityprovider"
-	"github.com/usememos/memos/core/instancesetting"
-	coreuser "github.com/usememos/memos/core/user"
-	apipb "github.com/usememos/memos/proto/gen/api"
-	storepb "github.com/usememos/memos/proto/gen/store"
-	"github.com/usememos/memos/store"
+	"github.com/Rtujjmk/-/core/identityprovider"
+	"github.com/Rtujjmk/-/core/instancesetting"
+	coreuser "github.com/Rtujjmk/-/core/user"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
+	"github.com/Rtujjmk/-/store"
 )
 
 // Reader is what a plan reads from the instance. *store.Store implements it.

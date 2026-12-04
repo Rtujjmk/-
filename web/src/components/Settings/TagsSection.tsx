@@ -4,7 +4,7 @@ import { isEqual } from "lodash-es";
 import { useEffect, useId, useMemo, useState } from "react";
 import { EyeOffIcon, PaletteIcon, PlusIcon, TagIcon, TrashIcon } from "@/components/icons";
 import { useAuth } from "@/contexts/AuthContext";
-import { useCommentScopeFilter } from "@/hooks/useMemoFilters";
+import { useCommentScopeFilter } from "@/hooks/usezamFilters";
 import { useTagCounts, useUpdateUserSetting, useUserStats } from "@/hooks/useUserQueries";
 import { combineCELFilters } from "@/lib/cel-filter";
 import { colorToHex } from "@/lib/color";

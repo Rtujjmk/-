@@ -3,11 +3,11 @@ package db
 import (
 	"github.com/pkg/errors"
 
-	"github.com/usememos/memos/internal/profile"
-	"github.com/usememos/memos/store"
-	"github.com/usememos/memos/store/db/mysql"
-	"github.com/usememos/memos/store/db/postgres"
-	"github.com/usememos/memos/store/db/sqlite"
+	"github.com/Rtujjmk/-/internal/profile"
+	"github.com/Rtujjmk/-/store"
+	"github.com/Rtujjmk/-/store/db/mysql"
+	"github.com/Rtujjmk/-/store/db/postgres"
+	"github.com/Rtujjmk/-/store/db/sqlite"
 )
 
 // NewDBDriver creates new db driver based on profile.

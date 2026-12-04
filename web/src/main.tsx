@@ -13,7 +13,7 @@ import { refreshAccessToken } from "@/connect";
 import { AuthProvider, useAuth } from "@/contexts/AuthContext";
 import { InstanceProvider, useInstance } from "@/contexts/InstanceContext";
 import { useImageRetryOnReconnect } from "@/hooks/useImageRetryOnReconnect";
-import { useLiveMemoRefresh } from "@/hooks/useLiveMemoRefresh";
+import { useLiveMemoRefresh } from "@/hooks/useLiveZamRefresh";
 import { useOutboxRuntime } from "@/hooks/useOutbox";
 import { useTokenRefreshOnFocus } from "@/hooks/useTokenRefreshOnFocus";
 import { getReachability, onReachable, startReachabilityMonitor } from "@/lib/offline/reachability";
@@ -109,7 +109,7 @@ function AppInitializer({ children }: { children: React.ReactNode }) {
 
   // Proactively refresh token on window focus to prevent 401 errors
   // Only enabled when user is authenticated
-  // Related: https://github.com/usememos/memos/issues/5589
+  // Related: https://github.com/Rtujjmk/-/issues/5589
   useTokenRefreshOnFocus(refreshAccessToken, !!currentUser);
 
   // Live refresh: listen for memo changes via SSE and invalidate caches.

@@ -7,7 +7,7 @@ import (
 
 	"google.golang.org/protobuf/proto"
 
-	storepb "github.com/usememos/memos/proto/gen/store"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
 )
 
 // ManagedError reports an API write refused because the configuration

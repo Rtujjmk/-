@@ -4,7 +4,7 @@ import { Tooltip } from "@usememos/ui";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import ReactionSelector from "@/components/MemoReactionListView/ReactionSelector";
 import { findEmoji } from "@/lib/emoji";
-import { MemoSchema } from "@/types/proto/api/memo_service_pb";
+import { MemoSchema } from "@/types/proto/api/zam_service_pb";
 
 const actions = vi.hoisted(() => ({ handleReactionClick: vi.fn(), hasReacted: () => false, isPending: false, canReact: true }));
 vi.mock("@/components/MemoReactionListView/hooks", () => ({ useReactionActions: () => actions }));

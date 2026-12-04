@@ -1,6 +1,6 @@
 import { useQueryClient } from "@tanstack/react-query";
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
-import { applyCreatedMemo, memoKeys } from "@/hooks/useMemoQueries";
+import { applyCreatedMemo, memoKeys } from "@/hooks/usezamQueries";
 import { useReachability } from "@/hooks/useReachability";
 import { userKeys, userUsageQueryOptions } from "@/hooks/useUserQueries";
 import { uploadWithSpec } from "@/lib/attachment-upload";
@@ -20,7 +20,7 @@ import {
 import { requestOutboxDrain, startOutboxDrain } from "@/lib/offline/outbox-drain";
 import { getReachability, subscribeReachability } from "@/lib/offline/reachability";
 import { showErrorToast, toast } from "@/lib/toast";
-import type { Memo } from "@/types/proto/api/memo_service_pb";
+import type { Memo } from "@/types/proto/api/zam_service_pb";
 import { translate } from "@/utils/i18n";
 
 /** The current user's unsent memos, oldest first. */

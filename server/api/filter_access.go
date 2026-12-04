@@ -8,8 +8,8 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	filterpkg "github.com/usememos/memos/filter"
-	"github.com/usememos/memos/store"
+	filterpkg "github.com/Rtujjmk/-/filter"
+	"github.com/Rtujjmk/-/store"
 )
 
 func (s *APIService) validateMemoFilterForUser(ctx context.Context, filterText string, user *store.User) error {

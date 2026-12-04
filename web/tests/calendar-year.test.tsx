@@ -2,7 +2,7 @@ import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it, vi } from "vitest";
 import { CalendarYear } from "@/components/CalendarView/CalendarYear";
-import type { FilteredMemoStats } from "@/hooks/useFilteredMemoStats";
+import type { FilteredMemoStats } from "@/hooks/useFilteredzametkitats";
 
 const env = vi.hoisted(() => ({ weekStartDayOffset: 1, reachability: "online" }));
 vi.mock("@/contexts/InstanceContext", () => ({ useInstance: () => ({ generalSetting: env }) }));

@@ -28,7 +28,7 @@ import { MEMO_CARD_BASE_CLASSES } from "@/components/MemoView/constants";
 import UserAvatar from "@/components/UserAvatar";
 import VisibilityIcon from "@/components/VisibilityIcon";
 import { cn } from "@/lib/utils";
-import { Visibility } from "@/types/proto/api/memo_service_pb";
+import { Visibility } from "@/types/proto/api/zam_service_pb";
 import { useTranslate } from "@/utils/i18n";
 
 /**

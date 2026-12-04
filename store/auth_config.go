@@ -8,7 +8,7 @@ import (
 	"google.golang.org/protobuf/encoding/protojson"
 	"google.golang.org/protobuf/proto"
 
-	storepb "github.com/usememos/memos/proto/gen/store"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
 )
 
 // ErrUnsafeAuthenticationConfiguration indicates a mutation would lock regular users out.

@@ -1,3 +1,3 @@
-import MemoDetailSidebar from "./MemoDetailSidebar";
+import MemoDetailSidebar from "./zamDetailSidebar";
 
 export { MemoDetailSidebar };

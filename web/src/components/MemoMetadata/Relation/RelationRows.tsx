@@ -1,11 +1,11 @@
 import { useMemo } from "react";
 import { LinkIcon, MilestoneIcon } from "@/components/icons";
-import type { MemoRelation } from "@/types/proto/api/memo_service_pb";
+import type { MemoRelation } from "@/types/proto/api/zam_service_pb";
 import { useTranslate } from "@/utils/i18n";
 import { MetadataRowDetail } from "../MetadataSection";
 import RelationRow from "./RelationRow";
 import { getRelationBuckets, getRelationMemo, getRelationMemoName, type RelationDirection } from "./relationHelpers";
-import { useRelationMemoDates, useResolvedRelationMemos } from "./useResolvedRelationMemos";
+import { useRelationMemoDates, useResolvedRelationMemos } from "./useResolvedRelationzametki";
 
 export interface RelationRowItem {
   relation: MemoRelation;

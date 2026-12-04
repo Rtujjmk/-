@@ -1,5 +1,5 @@
 import { lineTable, sourceRange } from "@usememos/editor";
-import { parseMemoAst, visitWithSource } from "@/lib/memo-ast";
+import { parseMemoAst, visitWithSource } from "@/lib/zam-ast";
 import type { Attachment } from "@/types/proto/api/attachment_service_pb";
 import { getAttachmentMotionGroupId, getAttachmentUrl, isImage } from "@/utils/attachment";
 

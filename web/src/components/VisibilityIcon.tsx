@@ -1,6 +1,6 @@
 import { cn } from "@/lib/utils";
-import type { Visibility } from "@/types/proto/api/memo_service_pb";
-import { getVisibilityOption } from "@/utils/memo";
+import type { Visibility } from "@/types/proto/api/zam_service_pb";
+import { getVisibilityOption } from "@/utils/zam";
 
 interface Props {
   visibility: Visibility;

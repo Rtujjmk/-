@@ -1,7 +1,7 @@
 import { Button, Menu, Tooltip } from "@usememos/ui";
 import { forwardRef, useMemo } from "react";
 import { ListTreeIcon, MoreHorizontalIcon } from "@/components/icons";
-import { useMemoFilterContext } from "@/contexts/MemoFilterContext";
+import { useMemoFilterContext } from "@/contexts/zamFilterContext";
 import { useLocalStorage, useOverflowTitle } from "@/hooks";
 import { cn } from "@/lib/utils";
 import { useTranslate } from "@/utils/i18n";

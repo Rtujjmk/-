@@ -14,10 +14,10 @@ import (
 	sdkmcp "github.com/modelcontextprotocol/go-sdk/mcp"
 	"github.com/stretchr/testify/require"
 
-	"github.com/usememos/memos/internal/clientip"
-	"github.com/usememos/memos/internal/httphandler"
-	"github.com/usememos/memos/internal/profile"
-	memosproto "github.com/usememos/memos/proto"
+	"github.com/Rtujjmk/-/internal/clientip"
+	"github.com/Rtujjmk/-/internal/httphandler"
+	"github.com/Rtujjmk/-/internal/profile"
+	memosproto "github.com/Rtujjmk/-/proto"
 )
 
 func TestIsAllowedMCPOrigin(t *testing.T) {

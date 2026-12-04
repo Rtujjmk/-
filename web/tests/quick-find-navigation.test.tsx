@@ -2,7 +2,7 @@ import { act, createEvent, fireEvent, render, screen, waitFor } from "@testing-l
 import { createMemoryRouter, RouterProvider, useLocation } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import QuickFindDialog from "@/components/AppSidebar/QuickFindDialog";
-import MemoFilters from "@/components/MemoFilters";
+import MemoFilters from "@/components/zamFilters";
 import { AppSidebarProvider, useAppSidebar } from "@/contexts/AppSidebarContext";
 import { SpaceProvider, useSpaceContext } from "@/contexts/SpaceContext";
 
@@ -16,7 +16,7 @@ const state = vi.hoisted(() => ({
 }));
 
 vi.mock("@/contexts/MemoFilterContext", async (importOriginal) => {
-  const actual = await importOriginal<typeof import("@/contexts/MemoFilterContext")>();
+  const actual = await importOriginal<typeof import("@/contexts/zamFilterContext")>();
   return {
     ...actual,
     useMemoFilterContext: () => ({

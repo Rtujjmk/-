@@ -1,8 +1,8 @@
 import { timestampDate } from "@bufbuild/protobuf/wkt";
 import { sortBy } from "lodash-es";
-import MemoCommentMessage from "@/components/Inbox/MemoCommentMessage";
-import MemoMentionMessage from "@/components/Inbox/MemoMentionMessage";
-import MemoReminderMessage from "@/components/Inbox/MemoReminderMessage";
+import MemoCommentMessage from "@/components/Inbox/zamCommentMessage";
+import MemoMentionMessage from "@/components/Inbox/zamMentionMessage";
+import MemoReminderMessage from "@/components/Inbox/zamReminderMessage";
 import SpaceInvitationMessage from "@/components/Inbox/SpaceInvitationMessage";
 import { BellIcon } from "@/components/icons";
 import Placeholder from "@/components/Placeholder";

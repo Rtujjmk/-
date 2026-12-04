@@ -6,7 +6,7 @@ import { editDraftBaseOf, useAutoSave } from "@/components/MemoEditor/edit/hooks
 import { initialEditorState, memoUpdateTimeKey } from "@/components/MemoEditor/edit/initialState";
 import { cacheService } from "@/components/MemoEditor/edit/services/cacheService";
 import { EditorProvider, useEditorContext } from "@/components/MemoEditor/edit/state";
-import { type Memo, MemoSchema, Visibility } from "@/types/proto/api/memo_service_pb";
+import { type Memo, MemoSchema, Visibility } from "@/types/proto/api/zam_service_pb";
 
 const KEY = cacheService.key("users/alice", "edit:memos/abc");
 const SAVED_AT = new Date("2026-11-29T08:00:00Z");

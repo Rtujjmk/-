@@ -14,9 +14,9 @@ import (
 	"google.golang.org/protobuf/encoding/protojson"
 	"google.golang.org/protobuf/proto"
 
-	apipb "github.com/usememos/memos/proto/gen/api"
-	"github.com/usememos/memos/proto/gen/api/apiconnect"
-	"github.com/usememos/memos/server/auth"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	"github.com/Rtujjmk/-/proto/gen/api/apiconnect"
+	"github.com/Rtujjmk/-/server/auth"
 )
 
 type uploadCountingReader struct {

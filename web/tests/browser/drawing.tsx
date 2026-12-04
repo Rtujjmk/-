@@ -16,7 +16,7 @@ import {
 } from "@/components/MemoEditor/edit/state";
 import { AuthProvider, useAuth } from "@/contexts/AuthContext";
 import { AttachmentSchema } from "@/types/proto/api/attachment_service_pb";
-import { MemoSchema } from "@/types/proto/api/memo_service_pb";
+import { MemoSchema } from "@/types/proto/api/zam_service_pb";
 import { UserSchema } from "@/types/proto/api/user_service_pb";
 import "@/index.css";
 

@@ -2,7 +2,7 @@ import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { createMemoryRouter, RouterProvider } from "react-router-dom";
 import { describe, expect, it, vi } from "vitest";
 import type { CalendarViewProps } from "@/components/CalendarView/CalendarView";
-import type { FilteredMemoStats } from "@/hooks/useFilteredMemoStats";
+import type { FilteredMemoStats } from "@/hooks/useFilteredzametkitats";
 import Calendar from "@/pages/Calendar";
 
 vi.mock("@/contexts/InstanceContext", () => ({ useInstance: () => ({ generalSetting: { weekStartDayOffset: 1 } }) }));

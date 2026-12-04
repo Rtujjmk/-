@@ -9,9 +9,9 @@ import { useTagSuggestions } from "@/components/MemoEditor/edit/hooks/useTagSugg
 import { createInitialState, EditorProvider, useEditorContext } from "@/components/MemoEditor/edit/state";
 import type { EditorController } from "@/components/MemoEditor/edit/types/editorController";
 import { aiServiceClient } from "@/connect";
-import { getMemoSuggestions, type MemoSuggestion } from "@/lib/memo-suggestions";
+import { getMemoSuggestions, type MemoSuggestion } from "@/lib/zam-suggestions";
 import { type SuggestTagsResponse, SuggestTagsResponseSchema } from "@/types/proto/api/ai_service_pb";
-import { Visibility } from "@/types/proto/api/memo_service_pb";
+import { Visibility } from "@/types/proto/api/zam_service_pb";
 
 vi.mock("@/utils/i18n", () => ({
   useTranslate: () => (key: string, values?: { visibility: string }) => (values ? `Set to ${values.visibility}` : key),

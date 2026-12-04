@@ -1,5 +1,5 @@
 import type { RefObject } from "react";
-import type { Memo } from "@/types/proto/api/memo_service_pb";
+import type { Memo } from "@/types/proto/api/zam_service_pb";
 
 export interface MemoActionMenuProps {
   cardRef?: RefObject<HTMLElement | null>;

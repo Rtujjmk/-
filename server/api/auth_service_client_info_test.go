@@ -6,11 +6,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/usememos/memos/internal/clientip"
+	"github.com/Rtujjmk/-/internal/clientip"
 
 	"google.golang.org/grpc/metadata"
 
-	storepb "github.com/usememos/memos/proto/gen/store"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
 )
 
 func TestParseUserAgent(t *testing.T) {

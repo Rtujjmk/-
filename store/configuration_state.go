@@ -9,7 +9,7 @@ import (
 	"google.golang.org/protobuf/encoding/protojson"
 	"google.golang.org/protobuf/proto"
 
-	storepb "github.com/usememos/memos/proto/gen/store"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
 )
 
 // The state record is one system_setting row. It is state, not a setting: the

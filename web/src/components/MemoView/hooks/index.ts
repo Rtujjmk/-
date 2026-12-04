@@ -1,2 +1,2 @@
 export { useImagePreview } from "./useImagePreview";
-export { useMemoHandlers } from "./useMemoHandlers";
+export { useMemoHandlers } from "./usezamHandlers";

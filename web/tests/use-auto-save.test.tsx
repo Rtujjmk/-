@@ -5,7 +5,7 @@ import { useAutoSave } from "@/components/MemoEditor/edit/hooks/useAutoSave";
 import { cacheService } from "@/components/MemoEditor/edit/services/cacheService";
 import { EditorProvider, useEditorContext } from "@/components/MemoEditor/edit/state";
 import { AttachmentSchema } from "@/types/proto/api/attachment_service_pb";
-import { Visibility } from "@/types/proto/api/memo_service_pb";
+import { Visibility } from "@/types/proto/api/zam_service_pb";
 
 // Probe surfaces the store's dispatch/actions plus the autosave API so tests can
 // drive content changes the way the editor does and assert on cache writes.

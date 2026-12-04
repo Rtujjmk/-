@@ -4,7 +4,7 @@ import { Link, useLocation } from "react-router-dom";
 import CreateSpaceDialog from "@/components/CreateSpaceDialog";
 import IdentityLabel from "@/components/IdentityLabel";
 import { ChevronsUpDownIcon, CompassIcon, HouseIcon, PlusIcon, type TablerIcon } from "@/components/icons";
-import MemosLogo from "@/components/MemosLogo";
+import MemosLogo from "@/components/zametkiLogo";
 import SpaceIcon from "@/components/SpaceIcon";
 import UserAvatar from "@/components/UserAvatar";
 import { useSpaceContext } from "@/contexts/SpaceContext";

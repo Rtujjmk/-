@@ -19,7 +19,7 @@ import (
 
 	"github.com/pkg/errors"
 
-	apipb "github.com/usememos/memos/proto/gen/api"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
 )
 
 // DefaultDir is the configuration directory used when none is given.

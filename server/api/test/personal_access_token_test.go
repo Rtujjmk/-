@@ -8,7 +8,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	apipb "github.com/usememos/memos/proto/gen/api"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
 )
 
 func TestCreatePersonalAccessTokenExpiration(t *testing.T) {

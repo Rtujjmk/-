@@ -7,7 +7,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/usememos/memos/store"
+	"github.com/Rtujjmk/-/store"
 )
 
 // TestListsAcceptLongIDLists lists by id lists of a few hundred entries.

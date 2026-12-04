@@ -3,7 +3,7 @@ import type { EditorMode } from "@usememos/editor";
 import type { Attachment } from "@/types/proto/api/attachment_service_pb";
 import { AttachmentSchema } from "@/types/proto/api/attachment_service_pb";
 
-import { type Location, LocationSchema, Visibility } from "@/types/proto/api/memo_service_pb";
+import { type Location, LocationSchema, Visibility } from "@/types/proto/api/zam_service_pb";
 import type { EditorSelection } from "../types/editorController";
 
 export const CACHE_DEBOUNCE_DELAY = 500;

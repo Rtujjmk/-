@@ -9,7 +9,7 @@ import (
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	apipb "github.com/usememos/memos/proto/gen/api"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
 )
 
 // TestGatewayMarshalerOmitsUnsetMessageFields pins the REST payload shape the

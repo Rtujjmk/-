@@ -5,15 +5,15 @@ import MemoView from "@/components/MemoView";
 import PagedMemoList, { EmptyLine, getMemoKey } from "@/components/PagedMemoList";
 import { useWelcomeGuide, WelcomeGuideDialog } from "@/components/WelcomeGuide";
 import { useAuth } from "@/contexts/AuthContext";
-import { useGlobalMemoEditor } from "@/contexts/GlobalMemoEditorContext";
-import { useMemoFilterContext } from "@/contexts/MemoFilterContext";
-import { NewMemoProvider } from "@/contexts/NewMemoContext";
+import { useGlobalMemoEditor } from "@/contexts/GlobalzamEditorContext";
+import { useMemoFilterContext } from "@/contexts/zamFilterContext";
+import { NewMemoProvider } from "@/contexts/NewzamContext";
 import { useSpaceContext } from "@/contexts/SpaceContext";
 import { useMemoFilters, useMemoSorting } from "@/hooks";
 import useCurrentUser from "@/hooks/useCurrentUser";
-import { useMemoSuggestions } from "@/hooks/useMemoSuggestions";
+import { useMemoSuggestions } from "@/hooks/usezametkiuggestions";
 import { State } from "@/types/proto/api/common_pb";
-import { Memo } from "@/types/proto/api/memo_service_pb";
+import { Memo } from "@/types/proto/api/zam_service_pb";
 import { useTranslate } from "@/utils/i18n";
 
 const Home = () => {

@@ -8,9 +8,9 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	apipb "github.com/usememos/memos/proto/gen/api"
-	"github.com/usememos/memos/provider/ai"
-	"github.com/usememos/memos/store"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	"github.com/Rtujjmk/-/provider/ai"
+	"github.com/Rtujjmk/-/store"
 )
 
 // aiModelListTimeout bounds a model listing for the settings page, which lists

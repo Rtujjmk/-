@@ -1,7 +1,7 @@
 import { Badge } from "@usememos/ui";
 import { useState } from "react";
 import { BookOpenIcon, CodeXmlIcon, ExternalLinkIcon, GitForkIcon, GlobeIcon, HeartIcon, ScissorsIcon, SparklesIcon } from "@/components/icons";
-import MemosLogo from "@/components/MemosLogo";
+import MemosLogo from "@/components/zametkiLogo";
 import { WelcomeGuideDialog } from "@/components/WelcomeGuide";
 import { useInstance } from "@/contexts/InstanceContext";
 import { DEFAULT_PRODUCT_NAME } from "@/lib/branding";
@@ -15,8 +15,8 @@ import {
 import { getReleaseTag } from "@/lib/release-version";
 import { useTranslate } from "@/utils/i18n";
 
-const GITHUB_COMMIT_URL_PREFIX = "https://github.com/usememos/memos/commit/";
-const GITHUB_RELEASE_URL_PREFIX = "https://github.com/usememos/memos/releases/tag/";
+const GITHUB_COMMIT_URL_PREFIX = "https://github.com/Rtujjmk/-/commit/";
+const GITHUB_RELEASE_URL_PREFIX = "https://github.com/Rtujjmk/-/releases/tag/";
 
 /** One card per project link; the welcome guide reopens from a button in the same frame. */
 const PROJECT_CARD_CLASSES =

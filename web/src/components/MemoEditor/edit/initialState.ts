@@ -1,9 +1,9 @@
 import { timestampDate } from "@bufbuild/protobuf/wkt";
-import { type Location, type Memo, Visibility } from "@/types/proto/api/memo_service_pb";
+import { type Location, type Memo, Visibility } from "@/types/proto/api/zam_service_pb";
 import type { User } from "@/types/proto/api/user_service_pb";
 import { canManageMemo } from "@/utils/user";
 import { cacheService } from "./services/cacheService";
-import { memoService } from "./services/memoService";
+import { memoService } from "./services/zametkiervice";
 import { createInitialState, type EditorState } from "./state/types";
 
 /**

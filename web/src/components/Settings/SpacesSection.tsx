@@ -4,7 +4,7 @@ import { useNavigate, useSearchParams } from "react-router-dom";
 import ConfirmDialog from "@/components/ConfirmDialog";
 import CreateSpaceDialog from "@/components/CreateSpaceDialog";
 import { ArrowLeftIcon, ChevronRightIcon, Clock3Icon, PlusIcon, ShieldCheckIcon, UserPlusIcon } from "@/components/icons";
-import InviteSpaceMemberDialog from "@/components/Settings/InviteSpaceMemberDialog";
+import InviteSpaceMemberDialog from "@/components/Settings/InviteSpaceZamberDialog";
 import SettingSection from "@/components/Settings/SettingSection";
 import SpaceIconPicker from "@/components/SpaceIconPicker";
 import SpaceMark from "@/components/SpaceMark";

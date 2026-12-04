@@ -10,11 +10,11 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	"github.com/usememos/memos/core/identityprovider"
-	"github.com/usememos/memos/core/instancesetting"
-	coreuser "github.com/usememos/memos/core/user"
-	"github.com/usememos/memos/internal/identifier"
-	"github.com/usememos/memos/internal/random"
+	"github.com/Rtujjmk/-/core/identityprovider"
+	"github.com/Rtujjmk/-/core/instancesetting"
+	coreuser "github.com/Rtujjmk/-/core/user"
+	"github.com/Rtujjmk/-/internal/identifier"
+	"github.com/Rtujjmk/-/internal/random"
 )
 
 const (

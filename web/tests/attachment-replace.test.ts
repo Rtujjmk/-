@@ -15,10 +15,10 @@ import {
   type MemoSaveOperations,
   memoService,
   mergeUploadedAttachments,
-} from "@/components/MemoEditor/edit/services/memoService";
+} from "@/components/MemoEditor/edit/services/zametkiervice";
 import { uploadService } from "@/components/MemoEditor/edit/services/uploadService";
 import { createInitialState } from "@/components/MemoEditor/edit/state/types";
-import { type Memo, MemoSchema } from "@/types/proto/api/memo_service_pb";
+import { type Memo, MemoSchema } from "@/types/proto/api/zam_service_pb";
 
 const attachment = (name: string, filename = `${name}.png`) => create(AttachmentSchema, { name, filename, type: "image/png" });
 

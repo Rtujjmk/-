@@ -10,11 +10,11 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	coreuser "github.com/usememos/memos/core/user"
-	storepb "github.com/usememos/memos/proto/gen/store"
-	"github.com/usememos/memos/provider/idp"
-	"github.com/usememos/memos/provider/idp/oauth2"
-	"github.com/usememos/memos/store"
+	coreuser "github.com/Rtujjmk/-/core/user"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
+	"github.com/Rtujjmk/-/provider/idp"
+	"github.com/Rtujjmk/-/provider/idp/oauth2"
+	"github.com/Rtujjmk/-/store"
 )
 
 func (s *APIService) resolveSSOUser(ctx context.Context, currentUser *store.User, identityProvider *storepb.IdentityProvider, userInfo *idp.IdentityProviderUserInfo) (*store.User, error) {

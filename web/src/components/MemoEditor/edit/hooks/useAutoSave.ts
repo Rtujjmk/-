@@ -1,7 +1,7 @@
 import { equals } from "@bufbuild/protobuf";
 import { useCallback, useEffect, useRef } from "react";
 import { AttachmentSchema } from "@/types/proto/api/attachment_service_pb";
-import { LocationSchema, type Memo } from "@/types/proto/api/memo_service_pb";
+import { LocationSchema, type Memo } from "@/types/proto/api/zam_service_pb";
 import { memoUpdateTimeKey } from "../initialState";
 import { cacheService, type EditorDraft, memoService } from "../services";
 import { type EditorState, useEditorStore } from "../state";

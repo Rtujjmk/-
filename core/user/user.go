@@ -8,10 +8,10 @@ import (
 	"github.com/pkg/errors"
 	"golang.org/x/crypto/bcrypt"
 
-	"github.com/usememos/memos/internal/identifier"
-	"github.com/usememos/memos/internal/random"
-	apipb "github.com/usememos/memos/proto/gen/api"
-	"github.com/usememos/memos/store"
+	"github.com/Rtujjmk/-/internal/identifier"
+	"github.com/Rtujjmk/-/internal/random"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	"github.com/Rtujjmk/-/store"
 )
 
 // NamePrefix starts every user resource name.

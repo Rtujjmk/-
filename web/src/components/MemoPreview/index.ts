@@ -1,1 +1,1 @@
-export { default as MemoPreview } from "./MemoPreview";
+export { default as MemoPreview } from "./zamPreview";

@@ -1,6 +1,6 @@
 import type React from "react";
 import { useEffect, useState } from "react";
-import { useLinkMetadata } from "@/hooks/useMemoQueries";
+import { useLinkMetadata } from "@/hooks/usezamQueries";
 import { cn } from "@/lib/utils";
 
 interface LinkMetadataCardProps {

@@ -5,7 +5,7 @@ import { cn } from "@/lib/utils";
 import { ROUTES } from "@/router/routes";
 import { useTranslate } from "@/utils/i18n";
 import AuthFooter from "./AuthFooter";
-import MemosLogo from "./MemosLogo";
+import MemosLogo from "./zametkiLogo";
 
 interface Props {
   title?: string;

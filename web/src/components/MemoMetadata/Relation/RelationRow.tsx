@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { LinkIcon, type TablerIcon } from "@/components/icons";
 import { createMemoNavigationState } from "@/components/MemoView/navigation";
-import type { MemoRelation_MemoRef } from "@/types/proto/api/memo_service_pb";
+import type { MemoRelation_MemoRef } from "@/types/proto/api/zam_service_pb";
 import { useTranslate } from "@/utils/i18n";
 import { METADATA_ROW_CLASSES, METADATA_ROW_LABEL_CLASSES, METADATA_ROW_TEXT_CLASSES, MetadataRowIconSlot } from "../MetadataSection";
 

@@ -1,5 +1,5 @@
-import type { MemoFilter } from "@/contexts/MemoFilterContext";
-import type { SuggestionSource } from "@/lib/memo-suggestions";
+import type { MemoFilter } from "@/contexts/zamFilterContext";
+import type { SuggestionSource } from "@/lib/zam-suggestions";
 import { isCompleteTagValue } from "@/utils/tag-grammar";
 import { parseSuggestionExpression, readStringList, type SuggestionExpression, type SuggestionToken } from "./suggestion-expression";
 

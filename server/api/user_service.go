@@ -16,11 +16,11 @@ import (
 	"google.golang.org/grpc/status"
 	"google.golang.org/protobuf/types/known/emptypb"
 
-	coreuser "github.com/usememos/memos/core/user"
-	"github.com/usememos/memos/internal/clientip"
-	"github.com/usememos/memos/internal/ratelimit"
-	apipb "github.com/usememos/memos/proto/gen/api"
-	"github.com/usememos/memos/store"
+	coreuser "github.com/Rtujjmk/-/core/user"
+	"github.com/Rtujjmk/-/internal/clientip"
+	"github.com/Rtujjmk/-/internal/ratelimit"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	"github.com/Rtujjmk/-/store"
 )
 
 const maxBatchGetUsers = 100

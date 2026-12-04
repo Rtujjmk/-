@@ -2,11 +2,11 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { renderHook, waitFor } from "@testing-library/react";
 import type { PropsWithChildren, ReactNode } from "react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { useResolvedRelationMemos } from "@/components/MemoMetadata/Relation/useResolvedRelationMemos";
+import { useResolvedRelationMemos } from "@/components/MemoMetadata/Relation/useResolvedRelationzametki";
 import { MentionResolutionProvider, useResolvedMentionUsernames, useResolvedUser } from "@/contexts/MentionResolutionContext";
-import { memoKeys } from "@/hooks/useMemoQueries";
+import { memoKeys } from "@/hooks/usezamQueries";
 import { useMemoViews, userKeys, useUser, useUsersByNames, useUsersByUsernames } from "@/hooks/useUserQueries";
-import type { Memo } from "@/types/proto/api/memo_service_pb";
+import type { Memo } from "@/types/proto/api/zam_service_pb";
 import type { User } from "@/types/proto/api/user_service_pb";
 
 const clients = vi.hoisted(() => ({

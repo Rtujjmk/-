@@ -11,9 +11,9 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/usememos/memos/provider/ai"
-	"github.com/usememos/memos/provider/ai/stt"
-	sttopenai "github.com/usememos/memos/provider/ai/stt/openai"
+	"github.com/Rtujjmk/-/provider/ai"
+	"github.com/Rtujjmk/-/provider/ai/stt"
+	sttopenai "github.com/Rtujjmk/-/provider/ai/stt/openai"
 )
 
 func TestTranscribe(t *testing.T) {

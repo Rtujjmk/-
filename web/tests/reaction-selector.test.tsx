@@ -5,11 +5,11 @@ import { Button, Tooltip } from "@usememos/ui";
 import type { ReactElement } from "react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { SmilePlusIcon } from "@/components/icons";
-import MemoReactionListView from "@/components/MemoReactionListView/MemoReactionListView";
+import MemoReactionListView from "@/components/MemoReactionListView/zamReactionListView";
 import ReactionSelector from "@/components/MemoReactionListView/ReactionSelector";
-import { memoKeys, useMemoRecord } from "@/hooks/useMemoQueries";
+import { memoKeys, useMemoRecord } from "@/hooks/usezamQueries";
 import { State } from "@/types/proto/api/common_pb";
-import { type Memo, MemoSchema, type Reaction, ReactionSchema } from "@/types/proto/api/memo_service_pb";
+import { type Memo, MemoSchema, type Reaction, ReactionSchema } from "@/types/proto/api/zam_service_pb";
 import { SpaceMember_Role } from "@/types/proto/api/space_service_pb";
 import { UserSchema } from "@/types/proto/api/user_service_pb";
 

@@ -19,11 +19,11 @@ import (
 	ghtml "github.com/yuin/goldmark/renderer/html"
 	"github.com/yuin/goldmark/text"
 
-	"github.com/usememos/memos/internal/identifier"
-	mast "github.com/usememos/memos/markdown/ast"
-	"github.com/usememos/memos/markdown/extensions"
-	"github.com/usememos/memos/markdown/renderer"
-	storepb "github.com/usememos/memos/proto/gen/store"
+	"github.com/Rtujjmk/-/internal/identifier"
+	mast "github.com/Rtujjmk/-/markdown/ast"
+	"github.com/Rtujjmk/-/markdown/extensions"
+	"github.com/Rtujjmk/-/markdown/renderer"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
 )
 
 // ManagedAttachmentReference is an attachment URL embedded using Markdown image syntax.

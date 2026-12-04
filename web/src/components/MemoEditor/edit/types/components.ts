@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
-import type { MemoSuggestion } from "@/lib/memo-suggestions";
+import type { MemoSuggestion } from "@/lib/zam-suggestions";
 import type { Attachment } from "@/types/proto/api/attachment_service_pb";
-import type { Location, Memo, Visibility } from "@/types/proto/api/memo_service_pb";
+import type { Location, Memo, Visibility } from "@/types/proto/api/zam_service_pb";
 import type { EditorFileOrigin } from "../extensions";
 import type { AudioRecorderStatus } from "../hooks/useAudioRecorder";
 import type { DrawingSource, LocalFile } from "./attachment";

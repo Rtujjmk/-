@@ -3,8 +3,8 @@ package identityprovider
 import (
 	"strings"
 
-	apipb "github.com/usememos/memos/proto/gen/api"
-	storepb "github.com/usememos/memos/proto/gen/store"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
 )
 
 // NamePrefix starts every identity provider resource name.

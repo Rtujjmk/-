@@ -1,8 +1,8 @@
 package api
 
 import (
-	apipb "github.com/usememos/memos/proto/gen/api"
-	"github.com/usememos/memos/provider/ai"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	"github.com/Rtujjmk/-/provider/ai"
 )
 
 func convertAIProviderSpecToProto(spec ai.ProviderSpec) *apipb.AIProviderTypeInfo {

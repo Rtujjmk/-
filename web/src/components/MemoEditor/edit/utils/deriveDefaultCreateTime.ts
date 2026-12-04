@@ -1,4 +1,4 @@
-import type { MemoFilter } from "@/contexts/MemoFilterContext";
+import type { MemoFilter } from "@/contexts/zamFilterContext";
 import { parseLocalDate } from "@/lib/calendar-utils";
 
 /**

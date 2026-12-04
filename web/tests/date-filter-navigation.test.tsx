@@ -1,7 +1,7 @@
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { MemoryRouter, useLocation } from "react-router-dom";
 import { describe, expect, it } from "vitest";
-import { MemoFilterProvider } from "@/contexts/MemoFilterContext";
+import { MemoFilterProvider } from "@/contexts/zamFilterContext";
 import { useDateFilterNavigation } from "@/hooks/useDateFilterNavigation";
 
 const Harness = () => {

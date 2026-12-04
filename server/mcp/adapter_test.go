@@ -12,8 +12,8 @@ import (
 	sdkmcp "github.com/modelcontextprotocol/go-sdk/mcp"
 	"github.com/stretchr/testify/require"
 
-	"github.com/usememos/memos/internal/clientip"
-	"github.com/usememos/memos/internal/httphandler"
+	"github.com/Rtujjmk/-/internal/clientip"
+	"github.com/Rtujjmk/-/internal/httphandler"
 )
 
 func TestNormalizeStructuredContentKeepsObjects(t *testing.T) {

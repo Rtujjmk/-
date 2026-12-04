@@ -12,13 +12,13 @@ import (
 	"github.com/stretchr/testify/require"
 	"google.golang.org/protobuf/encoding/protojson"
 
-	"github.com/usememos/memos/core/configuration"
-	"github.com/usememos/memos/internal/profile"
-	"github.com/usememos/memos/internal/version"
-	apipb "github.com/usememos/memos/proto/gen/api"
-	storepb "github.com/usememos/memos/proto/gen/store"
-	"github.com/usememos/memos/store"
-	"github.com/usememos/memos/store/db"
+	"github.com/Rtujjmk/-/core/configuration"
+	"github.com/Rtujjmk/-/internal/profile"
+	"github.com/Rtujjmk/-/internal/version"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
+	"github.com/Rtujjmk/-/store"
+	"github.com/Rtujjmk/-/store/db"
 )
 
 func TestConfigValidate(t *testing.T) {

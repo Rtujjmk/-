@@ -14,16 +14,16 @@ import (
 
 	"github.com/pkg/errors"
 
-	"github.com/usememos/memos/core/memopayload"
-	"github.com/usememos/memos/internal/clientip"
-	"github.com/usememos/memos/internal/httphandler"
-	"github.com/usememos/memos/internal/profile"
-	storepb "github.com/usememos/memos/proto/gen/store"
-	"github.com/usememos/memos/server/api"
-	"github.com/usememos/memos/server/fileserver"
-	"github.com/usememos/memos/server/frontend"
-	"github.com/usememos/memos/server/mcp"
-	"github.com/usememos/memos/store"
+	"github.com/Rtujjmk/-/core/memopayload"
+	"github.com/Rtujjmk/-/internal/clientip"
+	"github.com/Rtujjmk/-/internal/httphandler"
+	"github.com/Rtujjmk/-/internal/profile"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
+	"github.com/Rtujjmk/-/server/api"
+	"github.com/Rtujjmk/-/server/fileserver"
+	"github.com/Rtujjmk/-/server/frontend"
+	"github.com/Rtujjmk/-/server/mcp"
+	"github.com/Rtujjmk/-/store"
 )
 
 const (

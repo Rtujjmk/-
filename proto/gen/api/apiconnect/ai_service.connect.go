@@ -8,7 +8,7 @@ import (
 	connect "connectrpc.com/connect"
 	context "context"
 	errors "errors"
-	api "github.com/usememos/memos/proto/gen/api"
+	api "github.com/Rtujjmk/-/proto/gen/api"
 	http "net/http"
 	strings "strings"
 )

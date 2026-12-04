@@ -16,11 +16,11 @@ import (
 	"github.com/pkg/errors"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	"github.com/usememos/memos/internal/profile"
-	"github.com/usememos/memos/internal/random"
-	apipb "github.com/usememos/memos/proto/gen/api"
-	storepb "github.com/usememos/memos/proto/gen/store"
-	"github.com/usememos/memos/store"
+	"github.com/Rtujjmk/-/internal/profile"
+	"github.com/Rtujjmk/-/internal/random"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	storepb "github.com/Rtujjmk/-/proto/gen/store"
+	"github.com/Rtujjmk/-/store"
 )
 
 func convertAttachmentFromStore(attachment *store.Attachment) *apipb.Attachment {
@@ -79,7 +79,8 @@ func saveAttachmentContent(
 		return errors.New("default storage is not configured")
 	}
 
-	if defaultStorage.Type == storepb.StorageType_STORAGE_TYPE_LOCAL {
+	switch defaultStorage.Type {
+	case storepb.StorageType_STORAGE_TYPE_LOCAL:
 		filepathTemplate := "assets/{timestamp}_{uuid}_{filename}"
 		if instanceStorageSetting.FilepathTemplate != "" {
 			filepathTemplate = instanceStorageSetting.FilepathTemplate
@@ -143,7 +144,7 @@ func saveAttachmentContent(
 		create.Reference = internalPath
 		create.Blob = nil
 		create.StorageType = storepb.AttachmentStorageType_LOCAL
-	} else if defaultStorage.Type == storepb.StorageType_STORAGE_TYPE_S3 {
+	case storepb.StorageType_STORAGE_TYPE_S3:
 		driver, err := stores.StorageDriver(ctx, defaultStorage)
 		if err != nil {
 			return errors.Wrap(err, "failed to create storage driver")
@@ -177,7 +178,7 @@ func saveAttachmentContent(
 			},
 		}
 		create.Payload = payload
-	} else {
+	default:
 		blob, err := io.ReadAll(content)
 		if err != nil {
 			return errors.Wrap(err, "failed to read attachment content")

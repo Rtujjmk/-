@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { getRouteActionPolicy, getSidebarRouteKind } from "@/components/AppSidebar/routes";
 import { createMemoNavigationState, resolveMemoDetailOrigin, withMemoFilter } from "@/components/MemoView/navigation";
-import { isMemoCollectionRoute } from "@/lib/memo-views";
+import { isMemoCollectionRoute } from "@/lib/zam-views";
 import { getSpaceSwitchPath, resolveCollectionRoute } from "@/router/routes";
 
 describe("map navigation", () => {

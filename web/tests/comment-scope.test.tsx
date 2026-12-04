@@ -10,7 +10,7 @@ vi.mock("@/contexts/AuthContext", () => ({
 
 import { useWelcomeGuide } from "@/components/WelcomeGuide/useWelcomeGuide";
 import { updateDevicePreferences } from "@/hooks/useDevicePreferences";
-import { useCommentScopeFilter } from "@/hooks/useMemoFilters";
+import { useCommentScopeFilter } from "@/hooks/usezamFilters";
 
 describe("comment scope", () => {
   beforeEach(() => {

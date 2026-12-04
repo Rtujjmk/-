@@ -4,8 +4,8 @@ import { act, renderHook, waitFor } from "@testing-library/react";
 import type { ReactNode } from "react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { useReactionActions } from "@/components/MemoReactionListView/hooks";
-import { findMemoRecord, memoKeys, useMemoRecord } from "@/hooks/useMemoQueries";
-import { ListMemosResponseSchema, type Memo, MemoSchema, type Reaction, ReactionSchema } from "@/types/proto/api/memo_service_pb";
+import { findMemoRecord, memoKeys, useMemoRecord } from "@/hooks/usezamQueries";
+import { ListMemosResponseSchema, type Memo, MemoSchema, type Reaction, ReactionSchema } from "@/types/proto/api/zam_service_pb";
 
 const api = vi.hoisted(() => ({ getMemo: vi.fn(), upsertMemoReaction: vi.fn(), deleteMemoReaction: vi.fn(), showErrorToast: vi.fn() }));
 vi.mock("@/connect", () => ({ memoServiceClient: api }));

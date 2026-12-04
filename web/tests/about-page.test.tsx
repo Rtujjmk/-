@@ -55,7 +55,7 @@ describe("<About>", () => {
     expect(screen.getByText("about.description")).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /Version\s*v0\.25\.0/ })).toHaveAttribute(
       "href",
-      "https://github.com/usememos/memos/releases/tag/v0.25.0",
+      "https://github.com/Rtujjmk/-/releases/tag/v0.25.0",
     );
     expect(screen.getByRole("heading", { name: "Заметки" }).parentElement).toContainElement(
       screen.getByRole("link", { name: /Version\s*v0\.25\.0/ }),
@@ -72,7 +72,7 @@ describe("<About>", () => {
 
     expect(screen.getByRole("link", { name: /Version\s*26\.10\.18-dev\.0123456/ })).toHaveAttribute(
       "href",
-      "https://github.com/usememos/memos/commit/0123456789abcdef0123456789abcdef01234567",
+      "https://github.com/Rtujjmk/-/commit/0123456789abcdef0123456789abcdef01234567",
     );
     expect(screen.queryByRole("heading", { name: "about.build" })).not.toBeInTheDocument();
   });
@@ -84,7 +84,7 @@ describe("<About>", () => {
     expect(screen.getByRole("link", { name: /about\.documents/ })).toHaveAttribute("href", "https://usememos.com/docs");
     expect(screen.getByRole("link", { name: /about\.api-docs/ })).toHaveAttribute("href", "https://usememos.com/docs/api");
     expect(screen.getByRole("link", { name: /about\.web-clipper/ })).toHaveAttribute("href", "https://github.com/usememos/web-clipper");
-    expect(screen.getByRole("link", { name: /about\.github-repository/ })).toHaveAttribute("href", "https://github.com/usememos/memos");
+    expect(screen.getByRole("link", { name: /about\.github-repository/ })).toHaveAttribute("href", "https://github.com/Rtujjmk/-");
   });
 
   it("does not surface the instance URL, administrator, or birds", () => {

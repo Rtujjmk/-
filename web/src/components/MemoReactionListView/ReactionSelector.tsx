@@ -2,7 +2,7 @@ import { Button, Combobox, Popover, Tooltip } from "@usememos/ui";
 import { type ReactElement, type RefObject, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { SmilePlusIcon } from "@/components/icons";
 import { findEmoji } from "@/lib/emoji";
-import type { Memo } from "@/types/proto/api/memo_service_pb";
+import type { Memo } from "@/types/proto/api/zam_service_pb";
 import { useTranslate } from "@/utils/i18n";
 import { useReactionActions } from "./hooks";
 

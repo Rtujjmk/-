@@ -4,7 +4,7 @@ import type { MapPoint } from "./types";
 const GEOCODING = {
   endpoint: "https://nominatim.openstreetmap.org/reverse",
   searchEndpoint: "https://nominatim.openstreetmap.org/search",
-  userAgent: "Memos/1.0 (https://github.com/usememos/memos)",
+  userAgent: "Memos/1.0 (https://github.com/Rtujjmk/-)",
   format: "json",
 } as const;
 

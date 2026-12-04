@@ -23,12 +23,12 @@ const Home = lazyWithReload(() => import("@/pages/Home"));
 // editing session's and the composer renders with the page, never after it.
 const ComposingHome = lazyWithReload(() => Promise.all([import("@/pages/Home"), preloadMemoEditing()]).then(([page]) => page));
 const Inboxes = lazyWithReload(() => import("@/pages/Inboxes"));
-const MemoDetail = lazyWithReload(() => import("@/pages/MemoDetail"));
+const MemoDetail = lazyWithReload(() => import("@/pages/zamDetail"));
 const NotFound = lazyWithReload(() => import("@/pages/NotFound"));
 const PermissionDenied = lazyWithReload(() => import("@/pages/PermissionDenied"));
 const Attachments = lazyWithReload(() => import("@/pages/Attachments"));
 const Setting = lazyWithReload(() => import("@/pages/Setting"));
-const MemoViews = lazyWithReload(() => import("@/pages/MemoViews"));
+const MemoViews = lazyWithReload(() => import("@/pages/zamViews"));
 const SignIn = lazyWithReload(() => import("@/pages/SignIn"));
 const SignUp = lazyWithReload(() => import("@/pages/SignUp"));
 

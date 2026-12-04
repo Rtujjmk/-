@@ -8,11 +8,11 @@ import (
 	"github.com/pkg/errors"
 	"google.golang.org/protobuf/reflect/protoreflect"
 
-	"github.com/usememos/memos/core/identityprovider"
-	"github.com/usememos/memos/core/instancesetting"
-	coreuser "github.com/usememos/memos/core/user"
-	"github.com/usememos/memos/internal/identifier"
-	apipb "github.com/usememos/memos/proto/gen/api"
+	"github.com/Rtujjmk/-/core/identityprovider"
+	"github.com/Rtujjmk/-/core/instancesetting"
+	coreuser "github.com/Rtujjmk/-/core/user"
+	"github.com/Rtujjmk/-/internal/identifier"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
 )
 
 // Kind is the kind of a configurable resource.

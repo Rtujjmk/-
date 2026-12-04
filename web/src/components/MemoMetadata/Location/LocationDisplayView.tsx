@@ -3,7 +3,7 @@ import { useState } from "react";
 import { MapPinIcon } from "@/components/icons";
 import { METADATA_ROW_CLASSES, METADATA_ROW_TEXT_CLASSES, MetadataRowIconSlot } from "@/components/MemoMetadata/MetadataSection";
 import { LazyLocationPicker } from "@/components/map/LazyLocationPicker";
-import type { Location } from "@/types/proto/api/memo_service_pb";
+import type { Location } from "@/types/proto/api/zam_service_pb";
 import { getLocationCoordinatesText, getLocationDisplayText } from "./locationHelpers";
 
 interface LocationDisplayViewProps {

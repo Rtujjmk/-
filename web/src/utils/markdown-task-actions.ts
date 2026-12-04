@@ -1,5 +1,5 @@
 import { lineTable, visit } from "@usememos/editor";
-import { parseMemoAst } from "@/lib/memo-ast";
+import { parseMemoAst } from "@/lib/zam-ast";
 
 interface SourceRange {
   start: number;

@@ -13,8 +13,8 @@ import (
 	"google.golang.org/grpc/status"
 	"google.golang.org/protobuf/types/known/fieldmaskpb"
 
-	"github.com/usememos/memos/core/configuration"
-	apipb "github.com/usememos/memos/proto/gen/api"
+	"github.com/Rtujjmk/-/core/configuration"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
 )
 
 // applyConfiguration applies files to the test instance as `memos config apply` would.

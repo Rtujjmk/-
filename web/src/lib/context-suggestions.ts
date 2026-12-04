@@ -1,7 +1,7 @@
-import type { MemoFilter } from "@/contexts/MemoFilterContext";
-import type { Visibility } from "@/types/proto/api/memo_service_pb";
-import { VISIBILITY_OPTIONS } from "@/utils/memo";
-import type { MemoSuggestion, SuggestionSource } from "./memo-suggestions";
+import type { MemoFilter } from "@/contexts/zamFilterContext";
+import type { Visibility } from "@/types/proto/api/zam_service_pb";
+import { VISIBILITY_OPTIONS } from "@/utils/zam";
+import type { MemoSuggestion, SuggestionSource } from "./zam-suggestions";
 import { parseSuggestionExpression, readStringList, type SuggestionExpression, type SuggestionToken } from "./suggestion-expression";
 
 interface ContextConditions {

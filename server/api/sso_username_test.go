@@ -3,7 +3,7 @@ package api
 import (
 	"testing"
 
-	coreuser "github.com/usememos/memos/core/user"
+	coreuser "github.com/Rtujjmk/-/core/user"
 )
 
 func TestDeriveSSOUsername(t *testing.T) {

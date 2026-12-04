@@ -1,11 +1,11 @@
 import { create } from "@bufbuild/protobuf";
 import { useIsMutating, useMutation, useQueryClient } from "@tanstack/react-query";
 import { memoServiceClient } from "@/connect";
-import { findMemoRecord, memoKeys, updateMemoReactions } from "@/hooks/useMemoQueries";
-import { memoShareKeys } from "@/hooks/useMemoShareQueries";
+import { findMemoRecord, memoKeys, updateMemoReactions } from "@/hooks/usezamQueries";
+import { memoShareKeys } from "@/hooks/usezametkihareQueries";
 import { handleError } from "@/lib/error";
 import { showErrorToast } from "@/lib/toast";
-import { type Memo, type Reaction, ReactionSchema } from "@/types/proto/api/memo_service_pb";
+import { type Memo, type Reaction, ReactionSchema } from "@/types/proto/api/zam_service_pb";
 
 export function useToggleReaction(memo: Memo, creator: string | undefined) {
   const queryClient = useQueryClient();

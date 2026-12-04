@@ -3,7 +3,7 @@ import { fireEvent, screen, render as testingLibraryRender, within } from "@test
 import { MemoryRouter, useLocation } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import AppSidebar, { MobileAppHeader, MobileAppSidebar } from "@/components/AppSidebar";
-import { type MemoFilter } from "@/contexts/MemoFilterContext";
+import { type MemoFilter } from "@/contexts/zamFilterContext";
 import { getCollectionCreator, resolveCollectionRoute } from "@/router/routes";
 
 const authState = vi.hoisted(() => ({
@@ -89,7 +89,7 @@ vi.mock("@/contexts/InstanceContext", () => ({
 }));
 
 vi.mock("@/contexts/MemoFilterContext", async (importOriginal) => ({
-  ...(await importOriginal<typeof import("@/contexts/MemoFilterContext")>()),
+  ...(await importOriginal<typeof import("@/contexts/zamFilterContext")>()),
   useMemoFilterContext: () => ({
     filters: filterState.filters,
     memoView: undefined,
@@ -532,7 +532,7 @@ describe("App sidebar logo", () => {
     fireEvent.click(documentationLink);
     expect(sidebarState.setMobileOpen).toHaveBeenCalledWith(false);
     expect(screen.getByRole("link", { name: "about.api-docs" })).toHaveAttribute("href", "https://usememos.com/docs/api");
-    expect(screen.getByRole("link", { name: "about.github-repository" })).toHaveAttribute("href", "https://github.com/usememos/memos");
+    expect(screen.getByRole("link", { name: "about.github-repository" })).toHaveAttribute("href", "https://github.com/Rtujjmk/-");
     expect(screen.queryByText("Calendar")).not.toBeInTheDocument();
     expect(screen.queryByRole("region", { name: "common.statistics" })).not.toBeInTheDocument();
     expect(screen.queryByText("common.views")).not.toBeInTheDocument();

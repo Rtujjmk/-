@@ -17,8 +17,8 @@ import (
 	"google.golang.org/protobuf/reflect/protoregistry"
 	"gopkg.in/yaml.v3"
 
-	memosproto "github.com/usememos/memos/proto"
-	apipb "github.com/usememos/memos/proto/gen/api"
+	memosproto "github.com/Rtujjmk/-/proto"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
 )
 
 func TestCanonicalGatewayPattern(t *testing.T) {

@@ -5,7 +5,7 @@ import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { MapView } from "@/components/MapView/MapView";
 import type { MemoEditorDraftProps } from "@/components/MemoEditor";
-import { type Memo, MemoSchema } from "@/types/proto/api/memo_service_pb";
+import { type Memo, MemoSchema } from "@/types/proto/api/zam_service_pb";
 
 const mocks = vi.hoisted(() => ({
   editor: {} as MemoEditorDraftProps,

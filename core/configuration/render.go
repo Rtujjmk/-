@@ -5,7 +5,7 @@ import (
 	"io"
 	"strings"
 
-	apipb "github.com/usememos/memos/proto/gen/api"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
 )
 
 var actionSymbols = map[apipb.ResourceChange_Action]string{

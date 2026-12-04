@@ -5,7 +5,7 @@ import { CircleAlertIcon, SearchIcon } from "@/components/icons";
 import { memoServiceClient } from "@/connect";
 import i18n from "@/i18n";
 import { getErrorMessage } from "@/lib/error";
-import type { Memo } from "@/types/proto/api/memo_service_pb";
+import type { Memo } from "@/types/proto/api/zam_service_pb";
 import { useTranslate } from "@/utils/i18n";
 import PlaygroundSource from "./PlaygroundSource";
 

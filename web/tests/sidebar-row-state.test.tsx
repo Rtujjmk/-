@@ -6,9 +6,9 @@ import { describe, expect, it, vi } from "vitest";
 import SidebarRow, { sidebarRowStateClasses } from "@/components/AppSidebar/SidebarRow";
 import TagsSection from "@/components/AppSidebar/TagsSection";
 import { HashIcon } from "@/components/icons";
-import MemoFilters from "@/components/MemoFilters";
+import MemoFilters from "@/components/zamFilters";
 import { AppSidebarProvider } from "@/contexts/AppSidebarContext";
-import { MemoFilterProvider, useMemoFilterContext } from "@/contexts/MemoFilterContext";
+import { MemoFilterProvider, useMemoFilterContext } from "@/contexts/zamFilterContext";
 
 vi.mock("@/utils/i18n", () => ({ useTranslate: () => (key: string) => key }));
 vi.mock("@/hooks/useCurrentUser", () => ({ default: () => ({ name: "users/1" }) }));

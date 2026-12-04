@@ -4,7 +4,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/usememos/memos/provider/ai"
+	"github.com/Rtujjmk/-/provider/ai"
 )
 
 const defaultHTTPTimeout = 2 * time.Minute

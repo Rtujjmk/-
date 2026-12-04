@@ -11,8 +11,8 @@ import (
 	openaisdk "github.com/openai/openai-go/v3"
 	"github.com/pkg/errors"
 
-	"github.com/usememos/memos/provider/ai"
-	"github.com/usememos/memos/provider/ai/stt"
+	"github.com/Rtujjmk/-/provider/ai"
+	"github.com/Rtujjmk/-/provider/ai/stt"
 )
 
 // Transcriber implements stt.Transcriber for OpenAI-compatible STT endpoints.

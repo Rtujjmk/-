@@ -8,7 +8,7 @@ import { extractSpaceUidFromName, getDuplicateSpaceTitles } from "@/lib/space-di
 import { cn } from "@/lib/utils";
 import type { Space_Icon } from "@/types/proto/api/space_service_pb";
 import { useTranslate } from "@/utils/i18n";
-import { getAssignableVisibilityOptions, getVisibilityOption } from "@/utils/memo";
+import { getAssignableVisibilityOptions, getVisibilityOption } from "@/utils/zam";
 import type { AudienceMenuProps } from "../types";
 import "./AudienceMenu.css";
 

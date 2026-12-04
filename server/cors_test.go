@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/usememos/memos/internal/httphandler"
-	"github.com/usememos/memos/internal/profile"
+	"github.com/Rtujjmk/-/internal/httphandler"
+	"github.com/Rtujjmk/-/internal/profile"
 )
 
 func TestAllowedCORSOrigin(t *testing.T) {

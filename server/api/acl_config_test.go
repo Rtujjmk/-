@@ -9,7 +9,7 @@ import (
 	"google.golang.org/protobuf/reflect/protoregistry"
 
 	// Registers the API service descriptors looked up below.
-	_ "github.com/usememos/memos/proto/gen/api"
+	_ "github.com/Rtujjmk/-/proto/gen/api"
 )
 
 // TestPublicMethodsArePublic verifies that methods in PublicMethods are recognized as public.

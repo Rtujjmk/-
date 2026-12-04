@@ -8,10 +8,10 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	"github.com/usememos/memos/internal/ratelimit"
-	"github.com/usememos/memos/markdown/parser"
-	apipb "github.com/usememos/memos/proto/gen/api"
-	"github.com/usememos/memos/provider/ai"
+	"github.com/Rtujjmk/-/internal/ratelimit"
+	"github.com/Rtujjmk/-/markdown/parser"
+	apipb "github.com/Rtujjmk/-/proto/gen/api"
+	"github.com/Rtujjmk/-/provider/ai"
 )
 
 // SuggestTags recommends existing or new tags for a memo draft.
