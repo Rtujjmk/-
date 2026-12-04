@@ -5,17 +5,18 @@ import { DEVICE_PREFERENCES_KEY, updateDevicePreferences } from "@/hooks/useDevi
 const mocks = vi.hoisted(() => ({
   mutate: vi.fn(),
   refetchSettings: vi.fn(),
+  userGeneralSetting: {
+    locale: "en",
+    memoVisibility: "PRIVATE",
+    theme: "system",
+    saveMediaMetadata: false,
+  } as { locale: string; memoVisibility: string; theme: string; saveMediaMetadata: boolean } | undefined,
 }));
 
 vi.mock("@/contexts/AuthContext", () => ({
   useAuth: () => ({
     currentUser: { name: "users/alice" },
-    userGeneralSetting: {
-      locale: "en",
-      memoVisibility: "PRIVATE",
-      theme: "system",
-      saveMediaMetadata: false,
-    },
+    userGeneralSetting: mocks.userGeneralSetting,
     refetchSettings: mocks.refetchSettings,
   }),
 }));
@@ -40,7 +41,21 @@ import PreferencesSection from "@/components/Settings/PreferencesSection";
 describe("PreferencesSection", () => {
   beforeEach(() => {
     mocks.mutate.mockReset();
+    mocks.userGeneralSetting = {
+      locale: "en",
+      memoVisibility: "PRIVATE",
+      theme: "system",
+      saveMediaMetadata: false,
+    };
     localStorage.clear();
+  });
+
+  it("defaults the locale to Russian when the account has no saved preference", () => {
+    mocks.userGeneralSetting = undefined;
+
+    render(<PreferencesSection />);
+
+    expect(screen.getByRole("combobox", { name: "common.language" })).toHaveValue("Русский");
   });
 
   it("updates the account setting with the save_media_metadata field mask", () => {

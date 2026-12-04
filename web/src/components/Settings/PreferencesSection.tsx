@@ -88,7 +88,7 @@ const PreferencesSection = () => {
   const setting: UserSetting_GeneralSetting =
     generalSetting ||
     create(UserSetting_GeneralSettingSchema, {
-      locale: "en",
+      locale: "ru",
       memoVisibility: "PRIVATE",
       theme: "system",
       saveMediaMetadata: false,
